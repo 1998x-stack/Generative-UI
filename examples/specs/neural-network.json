@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "lang": "zh-CN",
+  "mode": "page",
+  "title": "从输入到损失：神经网络训练",
+  "subtitle": "一个最小的概念图：前向传播计算结果，损失反馈驱动参数更新。",
+  "sections": [
+    {
+      "type": "diagram",
+      "title": "前向传播与反馈",
+      "layers": [
+        [
+          {
+            "id": "in",
+            "label": "Input",
+            "detail": "输入特征"
+          }
+        ],
+        [
+          {
+            "id": "h1",
+            "label": "Hidden A",
+            "detail": "非线性变换"
+          },
+          {
+            "id": "h2",
+            "label": "Hidden B",
+            "detail": "非线性变换"
+          }
+        ],
+        [
+          {
+            "id": "out",
+            "label": "Prediction",
+            "detail": "模型输出"
+          }
+        ],
+        [
+          {
+            "id": "loss",
+            "label": "Loss",
+            "detail": "误差度量"
+          }
+        ]
+      ],
+      "edges": [
+        {
+          "from": "in",
+          "to": "h1",
+          "feedback": false
+        },
+        {
+          "from": "in",
+          "to": "h2",
+          "feedback": false
+        },
+        {
+          "from": "h1",
+          "to": "out",
+          "feedback": false
+        },
+        {
+          "from": "h2",
+          "to": "out",
+          "feedback": false
+        },
+        {
+          "from": "out",
+          "to": "loss",
+          "feedback": false
+        },
+        {
+          "from": "loss",
+          "to": "h2",
+          "feedback": true
+        }
+      ],
+      "caption": "实线表示前向计算依赖；虚线是概念上的训练反馈，并非完整的反向传播计算图。"
+    },
+    {
+      "type": "steps",
+      "title": "训练循环",
+      "items": [
+        {
+          "title": "Forward",
+          "body": "输入经过网络得到预测。"
+        },
+        {
+          "title": "Loss",
+          "body": "根据真实目标计算误差。"
+        },
+        {
+          "title": "Backward",
+          "body": "依据链式法则计算参数梯度。"
+        },
+        {
+          "title": "Update",
+          "body": "优化器按梯度调整参数。"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "不要混淆",
+      "body": "反向传播是计算梯度的算法，优化器才决定更新规则。"
+    }
+  ]
+}

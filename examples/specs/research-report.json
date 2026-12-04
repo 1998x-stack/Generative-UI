@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "lang": "zh-CN",
+  "mode": "page",
+  "title": "检索增强系统：如何衡量真实收益",
+  "subtitle": "研究简报 · 合成数据演示｜从单次准确率走向可审计的系统评估",
+  "sections": [
+    {
+      "type": "text",
+      "title": "核心发现",
+      "body": "检索与生成应分别评估。准确率提升可能伴随延迟和维护成本增长；部署决策需要同时考虑收益、风险和证据质量。"
+    },
+    {
+      "type": "metrics",
+      "items": [
+        {
+          "label": "Baseline",
+          "value": "62%",
+          "detail": "合成准确率"
+        },
+        {
+          "label": "Hybrid retrieval",
+          "value": "78%",
+          "detail": "+16 个百分点"
+        },
+        {
+          "label": "Reranked retrieval",
+          "value": "86%",
+          "detail": "+24 个百分点"
+        }
+      ]
+    },
+    {
+      "type": "chart",
+      "title": "准确率与检索策略",
+      "kind": "bar",
+      "labels": [
+        "Baseline",
+        "Hybrid",
+        "Rerank"
+      ],
+      "series": [
+        {
+          "name": "Accuracy",
+          "values": [
+            62,
+            78,
+            86
+          ]
+        }
+      ],
+      "unit": "%",
+      "caption": "模拟同一评测集的结果；并非真实实验。柱形从零开始。"
+    },
+    {
+      "type": "chart",
+      "title": "增加检索预算后的边际收益",
+      "kind": "line",
+      "labels": [
+        "1",
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "series": [
+        {
+          "name": "Accuracy",
+          "values": [
+            60,
+            69,
+            78,
+            83,
+            84
+          ]
+        }
+      ],
+      "unit": "%",
+      "caption": "横轴是检索预算（候选条数）的离散类别；合成数据只用于示范图表。"
+    },
+    {
+      "type": "comparison",
+      "title": "决策中的取舍",
+      "items": [
+        {
+          "title": "增加检索深度",
+          "body": "可能改善召回，但需要评估延迟与无关上下文。"
+        },
+        {
+          "title": "加入重排序",
+          "body": "可能提高相关性，但需增加模型计算与监控。"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "如何验证",
+      "body": "固定测试集和随机种子，保存每题证据、错误分类、延迟分位数，并报告置信区间。"
+    },
+    {
+      "type": "sources",
+      "items": [
+        {
+          "label": "本页数据",
+          "detail": "人工构造的示例，不用于真实系统选型。"
+        }
+      ]
+    }
+  ]
+}

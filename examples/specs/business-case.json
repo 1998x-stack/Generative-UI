@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "lang": "zh-CN",
+  "mode": "page",
+  "title": "商业案例：自建还是采购？",
+  "subtitle": "情境模拟 · 一家虚构企业需要选择内部知识平台的建设方式。",
+  "sections": [
+    {
+      "type": "text",
+      "title": "决策情境",
+      "body": "团队需要在三个月内上线知识检索。自建可以掌握数据边界，采购可以加快交付，但都可能产生长期隐性成本。"
+    },
+    {
+      "type": "metrics",
+      "items": [
+        {
+          "label": "建设期限",
+          "value": "90 天",
+          "detail": "案例假设"
+        },
+        {
+          "label": "候选方案",
+          "value": "2",
+          "detail": "自建 / 采购"
+        },
+        {
+          "label": "评估周期",
+          "value": "3 年",
+          "detail": "案例假设"
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "两条路线",
+      "items": [
+        {
+          "title": "自建平台",
+          "body": "前期投入较高，拥有完整的定制空间，承担运维与人才风险。"
+        },
+        {
+          "title": "采购方案",
+          "body": "初期交付快，但要审查数据合规、供应商锁定和续约条款。"
+        }
+      ]
+    },
+    {
+      "type": "chart",
+      "title": "三年成本情景",
+      "kind": "bar",
+      "labels": [
+        "Year 1",
+        "Year 2",
+        "Year 3"
+      ],
+      "series": [
+        {
+          "name": "Build",
+          "values": [
+            90,
+            35,
+            35
+          ]
+        },
+        {
+          "name": "Buy",
+          "values": [
+            55,
+            60,
+            65
+          ]
+        }
+      ],
+      "unit": "万元",
+      "caption": "完全虚构的情景假设，不代表市场报价；成本需按实际采购条款更新。"
+    },
+    {
+      "type": "steps",
+      "title": "课堂讨论",
+      "items": [
+        {
+          "title": "Define",
+          "body": "哪些约束是不可妥协的？"
+        },
+        {
+          "title": "Compare",
+          "body": "成本以外，哪些风险可以定量？"
+        },
+        {
+          "title": "Decide",
+          "body": "什么情况下应该改变选择？"
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "items": [
+        {
+          "label": "案例性质",
+          "detail": "虚构教学案例；成本由作者设定。"
+        }
+      ]
+    }
+  ]
+}

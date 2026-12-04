@@ -1,0 +1,56 @@
+---
+name: generative-ui-skill
+description: >-
+  Design and build polished, accessible, responsive, self-contained HTML and SVG visual explanations, interactive lessons, research reports, dashboards, business cases, mathematical visualizations and embeddable widgets. Use when asked to visualize, explain visually, generate HTML/SVG, build interactive charts or create a professional design artifact; not for ordinary text responses or when a specific output medium excludes HTML.
+metadata:
+  version: "1.0.0"
+  category: design-visualization
+  output: html-svg
+compatibility: Python 3.10+; jsonschema for schema validation; optional Playwright and Chromium for browser quality gates. Generated HTML requires only a modern browser.
+---
+
+# Generative UI Skill
+
+Build useful, restrained, trustworthy visual experiences. Treat interface design as information architecture, not decoration. This is an independent implementation inspired by publicly documented design practices, not an OpenAI internal renderer.
+
+## Deliverable contract
+
+- Default: a single offline HTML file with inline CSS, SVG, and local JavaScript when interaction is justified; no CDN, tracking, fonts fetched from the network, or remote assets by default.
+- Also keep a `*.json` source specification when using the structured renderer. If the user requests SVG only, output a standalone SVG with accessible title/description; do not substitute HTML.
+- For embed requests, use `mode: embed`, no fake application chrome, no full-page hero. State which sandbox permissions are needed. Do not claim native ChatGPT integration.
+- Preserve requested language, sources, factual values, units, and uncertainty. Never manufacture data or citations; clearly label illustrative data.
+- Report actual validation, browser widths, interaction checks and remaining issues; do not claim visual review or accessibility conformance if not performed.
+
+## Workflow (Plan → Compose → Render → Inspect → Refine → Deliver)
+
+1. Identify audience, task, question, medium, viewport and evidence. Determine the one takeaway and what the user should be able to do. Ask only if an essential requirement is missing; otherwise state reasonable assumptions.
+2. Choose a visual grammar: sequence → flow; comparison → bars/table; trend → line; relationship → scatter; structure → layered graph; mathematical mechanism → coordinate plot + meaningful parameters. Plain text is better when visualization adds no insight.
+3. Read `references/design-principles.md` and the relevant specialist reference; see routing below. Sketch a compact layout with one visual focal point, clear text hierarchy and consistent semantic colors. For a complex page, record a design brief with intended interactions and evidence.
+4. For supported layouts, author JSON against `schemas/ui.schema.json` (inspect `examples/specs/`). Run `python scripts/validate.py spec.json`, then `python scripts/render.py spec.json -o output.html`. Paths are relative to this skill directory or may be absolute. The renderer performs validation again. No raw HTML, arbitrary code, or SVG injection is accepted in the schema.
+5. For supported static chart/diagram SVG export, run `python scripts/export-svg.py spec.json --section INDEX -o output.svg` (zero-based section index). For unsupported designs (custom geometry, advanced interaction, other SVG-only), use native HTML/CSS/SVG and the local tokens. Follow the same accessibility and safety constraints; do not force an unsuitable template. Use `assets/custom-template.html` as a starting point if useful. This path is not automatically secured by the structured renderer; manually audit custom JS and markup.
+6. Test locally. Run `python scripts/visual-review.py output.html --out review` for 360/768/1280 px, light/dark, offline, keyboard interaction and basic layout checks; inspect screenshots with your visual capability. Use `python scripts/evaluate.py --browser` to run the bundled regression suite (not an evaluation of every new deliverable). If browser access is unavailable, disclose it and run schema/static validation where possible.
+7. Fix root causes: illegible labels, cropped marks, misleading scales, unresponsive controls, duplicated content, color-only encoding, inaccessible buttons, data ambiguity. Re-run tests. Deliver file, source, and concise verification note. No publishing or external writes without authorization.
+
+## Routing: load only the references needed
+
+| Task | Read |
+|---|---|
+| All visual artifacts | [Design principles](references/design-principles.md), [quality rubric](evals/visual-rubric.md) |
+| Text-heavy report / editorial | [Typography](references/typography.md), [color system](references/color-system.md) |
+| Diagram / math / standalone SVG | [SVG guidelines](references/svg-guidelines.md), [math](references/mathematics.md) |
+| Data dashboard / research | [Chart guidelines](references/chart-guidelines.md), [evidence](references/evidence.md) |
+| Interactive widget / embed | [Interaction](references/interaction-patterns.md), [security](references/security.md) |
+| Structured renderer | [Schema guide](references/schema-guide.md), [component catalog](components/README.md) |
+| Testing and reflection | [Quality gates](references/quality-gates.md), [rubric](evals/visual-rubric.md) |
+
+## Design rules
+
+- One main idea per visualization, with title, units, labels, and explanatory text where needed. Do not wrap every paragraph in a card; avoid arbitrary badges, decoration, gradients and excessive shadows.
+- Default text scale: 14–16px body, 12–13px annotation, 20–28px section/page heading; use readable mobile labels and flexible layout rather than scaling text with viewport width. Maintain 4.5:1 normal text contrast and keyboard-visible focus.
+- Use semantic color, and redundant text/shape/line-style cues; preserve meaning in dark mode. For charts show exact values or a table, avoid fake precision, start bars at zero, and distinguish simulation from observed evidence.
+- Interactive controls must change a meaningful derived quantity, provide labels, keyboard operation and reset where useful. Respect reduced motion. Prefer semantic HTML for text and controls, native SVG for data marks.
+- Escape untrusted strings, disallow arbitrary script or URLs in structured input, avoid external requests and secret data, and prefer least privilege when embedding.
+
+## Completion checklist
+
+Intent and evidence correct; appropriate visual encoding; clear hierarchy; mobile/desktop and light/dark verified where possible; all controls work; no unintentional network, overflow, JS errors or unsafe HTML; sources/limitations visible; artifact opens offline. For subjective visual evaluation use rubric and screenshot inspection, not automated pass count alone.

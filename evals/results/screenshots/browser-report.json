@@ -1,0 +1,788 @@
+[
+  {
+    "file": "agent-harness.html",
+    "width": 360,
+    "theme": "light",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "agent-harness-360-light.png",
+    "passed": true
+  },
+  {
+    "file": "agent-harness.html",
+    "width": 360,
+    "theme": "dark",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "agent-harness-360-dark.png",
+    "passed": true
+  },
+  {
+    "file": "agent-harness.html",
+    "width": 768,
+    "theme": "light",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "agent-harness-768-light.png",
+    "passed": true
+  },
+  {
+    "file": "agent-harness.html",
+    "width": 768,
+    "theme": "dark",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "agent-harness-768-dark.png",
+    "passed": true
+  },
+  {
+    "file": "agent-harness.html",
+    "width": 1280,
+    "theme": "light",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "agent-harness-1280-light.png",
+    "passed": true
+  },
+  {
+    "file": "agent-harness.html",
+    "width": 1280,
+    "theme": "dark",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "agent-harness-1280-dark.png",
+    "passed": true
+  },
+  {
+    "file": "business-case.html",
+    "width": 360,
+    "theme": "light",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "business-case-360-light.png",
+    "passed": true
+  },
+  {
+    "file": "business-case.html",
+    "width": 360,
+    "theme": "dark",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "business-case-360-dark.png",
+    "passed": true
+  },
+  {
+    "file": "business-case.html",
+    "width": 768,
+    "theme": "light",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "business-case-768-light.png",
+    "passed": true
+  },
+  {
+    "file": "business-case.html",
+    "width": 768,
+    "theme": "dark",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "business-case-768-dark.png",
+    "passed": true
+  },
+  {
+    "file": "business-case.html",
+    "width": 1280,
+    "theme": "light",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "business-case-1280-light.png",
+    "passed": true
+  },
+  {
+    "file": "business-case.html",
+    "width": 1280,
+    "theme": "dark",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "business-case-1280-dark.png",
+    "passed": true
+  },
+  {
+    "file": "interactive-math.html",
+    "width": 360,
+    "theme": "light",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset"
+    ],
+    "issues": [],
+    "screenshot": "interactive-math-360-light.png",
+    "passed": true
+  },
+  {
+    "file": "interactive-math.html",
+    "width": 360,
+    "theme": "dark",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset"
+    ],
+    "issues": [],
+    "screenshot": "interactive-math-360-dark.png",
+    "passed": true
+  },
+  {
+    "file": "interactive-math.html",
+    "width": 768,
+    "theme": "light",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset"
+    ],
+    "issues": [],
+    "screenshot": "interactive-math-768-light.png",
+    "passed": true
+  },
+  {
+    "file": "interactive-math.html",
+    "width": 768,
+    "theme": "dark",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset"
+    ],
+    "issues": [],
+    "screenshot": "interactive-math-768-dark.png",
+    "passed": true
+  },
+  {
+    "file": "interactive-math.html",
+    "width": 1280,
+    "theme": "light",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset"
+    ],
+    "issues": [],
+    "screenshot": "interactive-math-1280-light.png",
+    "passed": true
+  },
+  {
+    "file": "interactive-math.html",
+    "width": 1280,
+    "theme": "dark",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset"
+    ],
+    "issues": [],
+    "screenshot": "interactive-math-1280-dark.png",
+    "passed": true
+  },
+  {
+    "file": "neural-network.html",
+    "width": 360,
+    "theme": "light",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "neural-network-360-light.png",
+    "passed": true
+  },
+  {
+    "file": "neural-network.html",
+    "width": 360,
+    "theme": "dark",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "neural-network-360-dark.png",
+    "passed": true
+  },
+  {
+    "file": "neural-network.html",
+    "width": 768,
+    "theme": "light",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "neural-network-768-light.png",
+    "passed": true
+  },
+  {
+    "file": "neural-network.html",
+    "width": 768,
+    "theme": "dark",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "neural-network-768-dark.png",
+    "passed": true
+  },
+  {
+    "file": "neural-network.html",
+    "width": 1280,
+    "theme": "light",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "neural-network-1280-light.png",
+    "passed": true
+  },
+  {
+    "file": "neural-network.html",
+    "width": 1280,
+    "theme": "dark",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "neural-network-1280-dark.png",
+    "passed": true
+  },
+  {
+    "file": "research-report.html",
+    "width": 360,
+    "theme": "light",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "research-report-360-light.png",
+    "passed": true
+  },
+  {
+    "file": "research-report.html",
+    "width": 360,
+    "theme": "dark",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "research-report-360-dark.png",
+    "passed": true
+  },
+  {
+    "file": "research-report.html",
+    "width": 768,
+    "theme": "light",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "research-report-768-light.png",
+    "passed": true
+  },
+  {
+    "file": "research-report.html",
+    "width": 768,
+    "theme": "dark",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "research-report-768-dark.png",
+    "passed": true
+  },
+  {
+    "file": "research-report.html",
+    "width": 1280,
+    "theme": "light",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "research-report-1280-light.png",
+    "passed": true
+  },
+  {
+    "file": "research-report.html",
+    "width": 1280,
+    "theme": "dark",
+    "checks": {
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "research-report-1280-dark.png",
+    "passed": true
+  }
+]

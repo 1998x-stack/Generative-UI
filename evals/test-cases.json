@@ -1,0 +1,9 @@
+[
+ {"id":"research","spec":"research-report","intent":"Evidence-led research report with clearly synthetic data","checks":["bar baseline","trend labels","source note","mobile layout"]},
+ {"id":"math","spec":"interactive-math","intent":"Explore a positive-a quadratic","checks":["slider keyboard","vertex and discriminant","reset","dark mode"]},
+ {"id":"network","spec":"neural-network","intent":"Explain forward and feedback edges","checks":["unique IDs","connection list","responsive layout"]},
+ {"id":"case","spec":"business-case","intent":"Compare build versus buy","checks":["grouped bars","fictional data label","mobile"]},
+ {"id":"harness","spec":"agent-harness","intent":"Explain agent feedback workflow","checks":["embed layout","feedback edge","table"]},
+ {"id":"hostile-input","intent":"Reject executable fields and escape text","checks":["schema rejection","script injection escaped","duplicate JSON keys rejected"]},
+ {"id":"invalid-data","intent":"Reject inconsistent data","checks":["series length","row width","unknown node","invalid feedback"]}
+]

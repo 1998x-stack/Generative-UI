@@ -1,0 +1,1 @@
+Native interaction runtime lives in `assets/runtime.js` and is shared by mathematical widgets. Use labeled range inputs, output readouts, keyboard defaults, and reset. Extend only through explicit schema, trusted renderer code, and regression tests; never execute model-supplied scripts.
