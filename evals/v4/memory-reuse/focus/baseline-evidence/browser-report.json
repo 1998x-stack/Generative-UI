@@ -1,0 +1,374 @@
+[
+  {
+    "file": "baseline.html",
+    "width": 360,
+    "theme": "light",
+    "checks": {
+      "geometry": {
+        "documentHeight": 1582,
+        "mainWidth": 360,
+        "minVisualWidth": 328,
+        "pairColumns": [],
+        "studioColumns": [
+          "none"
+        ]
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [
+          {
+            "code": "SVG_SMALL",
+            "where": "q0-t q0-d",
+            "detail": {
+              "count": 12,
+              "minPx": 10.93,
+              "sample": [
+                "-5",
+                "-2.2",
+                "-3",
+                "5.49"
+              ]
+            }
+          }
+        ],
+        "figures": [
+          {
+            "where": "q0-t q0-d",
+            "width": 328,
+            "labels": 12,
+            "minLabelPx": 10.93
+          }
+        ],
+        "headingPx": 25,
+        "bodyPx": 15
+      }
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset",
+      "checkpoint keyboard reveal/close"
+    ],
+    "issues": [],
+    "screenshot": "baseline-360-light.png",
+    "screenshot_sha256": "c07612b5e68f49e7eaaabfa7efc1bb60ee848692568fcbbfd73cef459f1223ca",
+    "html_sha256": "b697a77e42a03a96ad39d81a2940028e6cc315e193c858a3b4b2766609bfd1df",
+    "passed": true
+  },
+  {
+    "file": "baseline.html",
+    "width": 360,
+    "theme": "dark",
+    "checks": {
+      "geometry": {
+        "documentHeight": 1582,
+        "mainWidth": 360,
+        "minVisualWidth": 328,
+        "pairColumns": [],
+        "studioColumns": [
+          "none"
+        ]
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [
+          {
+            "code": "SVG_SMALL",
+            "where": "q0-t q0-d",
+            "detail": {
+              "count": 12,
+              "minPx": 10.93,
+              "sample": [
+                "-5",
+                "-2.2",
+                "-3",
+                "5.49"
+              ]
+            }
+          }
+        ],
+        "figures": [
+          {
+            "where": "q0-t q0-d",
+            "width": 328,
+            "labels": 12,
+            "minLabelPx": 10.93
+          }
+        ],
+        "headingPx": 25,
+        "bodyPx": 15
+      }
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset",
+      "checkpoint keyboard reveal/close"
+    ],
+    "issues": [],
+    "screenshot": "baseline-360-dark.png",
+    "screenshot_sha256": "53c63b5b21de1ec994e61c5a498d87507d95a9d3e369504102031b62d5c9b6a3",
+    "html_sha256": "b697a77e42a03a96ad39d81a2940028e6cc315e193c858a3b4b2766609bfd1df",
+    "passed": true
+  },
+  {
+    "file": "baseline.html",
+    "width": 768,
+    "theme": "light",
+    "checks": {
+      "geometry": {
+        "documentHeight": 1600,
+        "mainWidth": 768,
+        "minVisualWidth": 480,
+        "pairColumns": [],
+        "studioColumns": [
+          "none"
+        ]
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [],
+        "figures": [
+          {
+            "where": "q0-t q0-d",
+            "width": 480,
+            "labels": 12,
+            "minLabelPx": 16
+          }
+        ],
+        "headingPx": 25,
+        "bodyPx": 16
+      }
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset",
+      "checkpoint keyboard reveal/close"
+    ],
+    "issues": [],
+    "screenshot": "baseline-768-light.png",
+    "screenshot_sha256": "3be46094240974e5a4d6ed52466601707a26ebfedf9f12e67adbfcf5cae10a2f",
+    "html_sha256": "b697a77e42a03a96ad39d81a2940028e6cc315e193c858a3b4b2766609bfd1df",
+    "passed": true
+  },
+  {
+    "file": "baseline.html",
+    "width": 768,
+    "theme": "dark",
+    "checks": {
+      "geometry": {
+        "documentHeight": 1600,
+        "mainWidth": 768,
+        "minVisualWidth": 480,
+        "pairColumns": [],
+        "studioColumns": [
+          "none"
+        ]
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [],
+        "figures": [
+          {
+            "where": "q0-t q0-d",
+            "width": 480,
+            "labels": 12,
+            "minLabelPx": 16
+          }
+        ],
+        "headingPx": 25,
+        "bodyPx": 16
+      }
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset",
+      "checkpoint keyboard reveal/close"
+    ],
+    "issues": [],
+    "screenshot": "baseline-768-dark.png",
+    "screenshot_sha256": "3748e014d76d33edde798f5c63d74ea6ffe3ac032357aa5c4ce8ddb6058787ab",
+    "html_sha256": "b697a77e42a03a96ad39d81a2940028e6cc315e193c858a3b4b2766609bfd1df",
+    "passed": true
+  },
+  {
+    "file": "baseline.html",
+    "width": 1280,
+    "theme": "light",
+    "checks": {
+      "geometry": {
+        "documentHeight": 1695,
+        "mainWidth": 780,
+        "minVisualWidth": 480,
+        "pairColumns": [],
+        "studioColumns": [
+          "none"
+        ]
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [],
+        "figures": [
+          {
+            "where": "q0-t q0-d",
+            "width": 480,
+            "labels": 12,
+            "minLabelPx": 16
+          }
+        ],
+        "headingPx": 36,
+        "bodyPx": 16
+      }
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset",
+      "checkpoint keyboard reveal/close"
+    ],
+    "issues": [],
+    "screenshot": "baseline-1280-light.png",
+    "screenshot_sha256": "03dea3ff7f99f79812bcefdfe19889c16c4d97be67b267e061121daddc41b6f3",
+    "html_sha256": "b697a77e42a03a96ad39d81a2940028e6cc315e193c858a3b4b2766609bfd1df",
+    "passed": true
+  },
+  {
+    "file": "baseline.html",
+    "width": 1280,
+    "theme": "dark",
+    "checks": {
+      "geometry": {
+        "documentHeight": 1695,
+        "mainWidth": 780,
+        "minVisualWidth": 480,
+        "pairColumns": [],
+        "studioColumns": [
+          "none"
+        ]
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [],
+        "figures": [
+          {
+            "where": "q0-t q0-d",
+            "width": 480,
+            "labels": 12,
+            "minLabelPx": 16
+          }
+        ],
+        "headingPx": 36,
+        "bodyPx": 16
+      }
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset",
+      "checkpoint keyboard reveal/close"
+    ],
+    "issues": [],
+    "screenshot": "baseline-1280-dark.png",
+    "screenshot_sha256": "ad1817d9b35a4aa3f27eeda0d5e7f96d4b9d6621c179e46f2b9305019f32e12d",
+    "html_sha256": "b697a77e42a03a96ad39d81a2940028e6cc315e193c858a3b4b2766609bfd1df",
+    "passed": true
+  }
+]

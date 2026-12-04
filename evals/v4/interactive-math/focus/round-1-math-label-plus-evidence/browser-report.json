@@ -1,0 +1,344 @@
+[
+  {
+    "file": "round-1-math-label-plus.html",
+    "width": 360,
+    "theme": "light",
+    "checks": {
+      "geometry": {
+        "documentHeight": 1551,
+        "mainWidth": 360,
+        "minVisualWidth": 328,
+        "pairColumns": [],
+        "studioColumns": [
+          "none"
+        ]
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [],
+        "figures": [
+          {
+            "where": "q0-t q0-d",
+            "width": 328,
+            "labels": 12,
+            "minLabelPx": 12.76
+          }
+        ],
+        "headingPx": 25,
+        "bodyPx": 15
+      }
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset",
+      "checkpoint keyboard reveal/close"
+    ],
+    "issues": [],
+    "screenshot": "round-1-math-label-plus-360-light.png",
+    "screenshot_sha256": "2c1ea5f62617853fd1265e0aef00bfe33050dd214b9cb6123efed4437b1c7b83",
+    "html_sha256": "8bb0a4f6b3ace901f4306142036aa42425b03354fdbbca6f2f62f6201aefaa20",
+    "passed": true
+  },
+  {
+    "file": "round-1-math-label-plus.html",
+    "width": 360,
+    "theme": "dark",
+    "checks": {
+      "geometry": {
+        "documentHeight": 1551,
+        "mainWidth": 360,
+        "minVisualWidth": 328,
+        "pairColumns": [],
+        "studioColumns": [
+          "none"
+        ]
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [],
+        "figures": [
+          {
+            "where": "q0-t q0-d",
+            "width": 328,
+            "labels": 12,
+            "minLabelPx": 12.76
+          }
+        ],
+        "headingPx": 25,
+        "bodyPx": 15
+      }
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset",
+      "checkpoint keyboard reveal/close"
+    ],
+    "issues": [],
+    "screenshot": "round-1-math-label-plus-360-dark.png",
+    "screenshot_sha256": "3bea14432fea6f9528d1dd041534a25603838329e3db23da0401580016b75352",
+    "html_sha256": "8bb0a4f6b3ace901f4306142036aa42425b03354fdbbca6f2f62f6201aefaa20",
+    "passed": true
+  },
+  {
+    "file": "round-1-math-label-plus.html",
+    "width": 768,
+    "theme": "light",
+    "checks": {
+      "geometry": {
+        "documentHeight": 1600,
+        "mainWidth": 768,
+        "minVisualWidth": 480,
+        "pairColumns": [],
+        "studioColumns": [
+          "none"
+        ]
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [],
+        "figures": [
+          {
+            "where": "q0-t q0-d",
+            "width": 480,
+            "labels": 12,
+            "minLabelPx": 18.67
+          }
+        ],
+        "headingPx": 25,
+        "bodyPx": 16
+      }
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset",
+      "checkpoint keyboard reveal/close"
+    ],
+    "issues": [],
+    "screenshot": "round-1-math-label-plus-768-light.png",
+    "screenshot_sha256": "248d87823405d29f805196c84bf44b02d530e69aa09ba87e83d8682e8565b25d",
+    "html_sha256": "8bb0a4f6b3ace901f4306142036aa42425b03354fdbbca6f2f62f6201aefaa20",
+    "passed": true
+  },
+  {
+    "file": "round-1-math-label-plus.html",
+    "width": 768,
+    "theme": "dark",
+    "checks": {
+      "geometry": {
+        "documentHeight": 1600,
+        "mainWidth": 768,
+        "minVisualWidth": 480,
+        "pairColumns": [],
+        "studioColumns": [
+          "none"
+        ]
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [],
+        "figures": [
+          {
+            "where": "q0-t q0-d",
+            "width": 480,
+            "labels": 12,
+            "minLabelPx": 18.67
+          }
+        ],
+        "headingPx": 25,
+        "bodyPx": 16
+      }
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset",
+      "checkpoint keyboard reveal/close"
+    ],
+    "issues": [],
+    "screenshot": "round-1-math-label-plus-768-dark.png",
+    "screenshot_sha256": "54cf16e4cbdaf78d9b0589e01f31c7eb0a11e1124ed0d4ffe9d9e11f2293c3f9",
+    "html_sha256": "8bb0a4f6b3ace901f4306142036aa42425b03354fdbbca6f2f62f6201aefaa20",
+    "passed": true
+  },
+  {
+    "file": "round-1-math-label-plus.html",
+    "width": 1280,
+    "theme": "light",
+    "checks": {
+      "geometry": {
+        "documentHeight": 1695,
+        "mainWidth": 780,
+        "minVisualWidth": 480,
+        "pairColumns": [],
+        "studioColumns": [
+          "none"
+        ]
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [],
+        "figures": [
+          {
+            "where": "q0-t q0-d",
+            "width": 480,
+            "labels": 12,
+            "minLabelPx": 18.67
+          }
+        ],
+        "headingPx": 36,
+        "bodyPx": 16
+      }
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset",
+      "checkpoint keyboard reveal/close"
+    ],
+    "issues": [],
+    "screenshot": "round-1-math-label-plus-1280-light.png",
+    "screenshot_sha256": "0e2e57896d28ac0a7542b7f8ce5c4706f41c29e9f9222ce4b4ed415ce5a1344d",
+    "html_sha256": "8bb0a4f6b3ace901f4306142036aa42425b03354fdbbca6f2f62f6201aefaa20",
+    "passed": true
+  },
+  {
+    "file": "round-1-math-label-plus.html",
+    "width": 1280,
+    "theme": "dark",
+    "checks": {
+      "geometry": {
+        "documentHeight": 1695,
+        "mainWidth": 780,
+        "minVisualWidth": 480,
+        "pairColumns": [],
+        "studioColumns": [
+          "none"
+        ]
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [],
+        "figures": [
+          {
+            "where": "q0-t q0-d",
+            "width": 480,
+            "labels": 12,
+            "minLabelPx": 18.67
+          }
+        ],
+        "headingPx": 36,
+        "bodyPx": 16
+      }
+    },
+    "interaction": [
+      "keyboard update",
+      "discriminant",
+      "extreme vertex",
+      "double root",
+      "reset",
+      "checkpoint keyboard reveal/close"
+    ],
+    "issues": [],
+    "screenshot": "round-1-math-label-plus-1280-dark.png",
+    "screenshot_sha256": "4877c88faff3587c61181c9d9522be1ef743160b3dcf024c73bcaad3b6c2c3ae",
+    "html_sha256": "8bb0a4f6b3ace901f4306142036aa42425b03354fdbbca6f2f62f6201aefaa20",
+    "passed": true
+  }
+]

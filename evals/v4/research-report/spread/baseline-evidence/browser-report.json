@@ -1,0 +1,338 @@
+[
+  {
+    "file": "baseline.html",
+    "width": 360,
+    "theme": "light",
+    "checks": {
+      "geometry": {
+        "documentHeight": 2131,
+        "mainWidth": 360,
+        "minVisualWidth": 328,
+        "pairColumns": [
+          "328px"
+        ],
+        "studioColumns": []
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [],
+        "figures": [
+          {
+            "where": "ch2m-title ch2m-desc",
+            "width": 328,
+            "labels": 11,
+            "minLabelPx": 12.3
+          },
+          {
+            "where": "ch3m-title ch3m-desc",
+            "width": 328,
+            "labels": 8,
+            "minLabelPx": 13.33
+          }
+        ],
+        "headingPx": 27,
+        "bodyPx": 15
+      }
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "baseline-360-light.png",
+    "screenshot_sha256": "a806e88e4976946559672a02807e4278ee4207b9f977aac0fdb3137194b65ad5",
+    "html_sha256": "bed79c3203f82a49b197f06f051d84600fcc25de62fb376686b08f6a6336d9ee",
+    "passed": true
+  },
+  {
+    "file": "baseline.html",
+    "width": 360,
+    "theme": "dark",
+    "checks": {
+      "geometry": {
+        "documentHeight": 2131,
+        "mainWidth": 360,
+        "minVisualWidth": 328,
+        "pairColumns": [
+          "328px"
+        ],
+        "studioColumns": []
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [],
+        "figures": [
+          {
+            "where": "ch2m-title ch2m-desc",
+            "width": 328,
+            "labels": 11,
+            "minLabelPx": 12.3
+          },
+          {
+            "where": "ch3m-title ch3m-desc",
+            "width": 328,
+            "labels": 8,
+            "minLabelPx": 13.33
+          }
+        ],
+        "headingPx": 27,
+        "bodyPx": 15
+      }
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "baseline-360-dark.png",
+    "screenshot_sha256": "75745c1c760319a0068891a8e6ad9ffa04a1cfe0a1eb6ffba23bd7b7151ee920",
+    "html_sha256": "bed79c3203f82a49b197f06f051d84600fcc25de62fb376686b08f6a6336d9ee",
+    "passed": true
+  },
+  {
+    "file": "baseline.html",
+    "width": 768,
+    "theme": "light",
+    "checks": {
+      "geometry": {
+        "documentHeight": 1905,
+        "mainWidth": 768,
+        "minVisualWidth": 691,
+        "pairColumns": [
+          "691.219px"
+        ],
+        "studioColumns": []
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [],
+        "figures": [
+          {
+            "where": "ch2w-title ch2w-desc",
+            "width": 691.22,
+            "labels": 11,
+            "minLabelPx": 12.76
+          },
+          {
+            "where": "ch3w-title ch3w-desc",
+            "width": 691.22,
+            "labels": 9,
+            "minLabelPx": 13.82
+          }
+        ],
+        "headingPx": 27.648,
+        "bodyPx": 16
+      }
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "baseline-768-light.png",
+    "screenshot_sha256": "01a6ac526b8d64716bae0c796024fe909d2fe9e8fb1ad27c0c3a96fd8535b4e6",
+    "html_sha256": "bed79c3203f82a49b197f06f051d84600fcc25de62fb376686b08f6a6336d9ee",
+    "passed": true
+  },
+  {
+    "file": "baseline.html",
+    "width": 768,
+    "theme": "dark",
+    "checks": {
+      "geometry": {
+        "documentHeight": 1905,
+        "mainWidth": 768,
+        "minVisualWidth": 691,
+        "pairColumns": [
+          "691.219px"
+        ],
+        "studioColumns": []
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [],
+        "figures": [
+          {
+            "where": "ch2w-title ch2w-desc",
+            "width": 691.22,
+            "labels": 11,
+            "minLabelPx": 12.76
+          },
+          {
+            "where": "ch3w-title ch3w-desc",
+            "width": 691.22,
+            "labels": 9,
+            "minLabelPx": 13.82
+          }
+        ],
+        "headingPx": 27.648,
+        "bodyPx": 16
+      }
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "baseline-768-dark.png",
+    "screenshot_sha256": "2f0639c83d3276313ab2f1254ef527e0b47820259a1fad01a2658010912e20f4",
+    "html_sha256": "bed79c3203f82a49b197f06f051d84600fcc25de62fb376686b08f6a6336d9ee",
+    "passed": true
+  },
+  {
+    "file": "baseline.html",
+    "width": 1280,
+    "theme": "light",
+    "checks": {
+      "geometry": {
+        "documentHeight": 1420,
+        "mainWidth": 1200,
+        "minVisualWidth": 522,
+        "pairColumns": [
+          "522px 522px"
+        ],
+        "studioColumns": []
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.58,
+        "--muted/--bg": 6.47,
+        "--accent/--bg": 6.11,
+        "--ink/--surface": 15.24,
+        "--muted/--surface": 6.77,
+        "--accent/--surface": 6.39
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [],
+        "figures": [
+          {
+            "where": "ch2w-title ch2w-desc",
+            "width": 522,
+            "labels": 11,
+            "minLabelPx": 12.05
+          },
+          {
+            "where": "ch3w-title ch3w-desc",
+            "width": 522,
+            "labels": 9,
+            "minLabelPx": 12.85
+          }
+        ],
+        "headingPx": 43,
+        "bodyPx": 16
+      }
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "baseline-1280-light.png",
+    "screenshot_sha256": "2b2615f2e9f5fd9353c234b3e2f908bb3a5cfb6d28302c1e6a6e2b393b3250dc",
+    "html_sha256": "bed79c3203f82a49b197f06f051d84600fcc25de62fb376686b08f6a6336d9ee",
+    "passed": true
+  },
+  {
+    "file": "baseline.html",
+    "width": 1280,
+    "theme": "dark",
+    "checks": {
+      "geometry": {
+        "documentHeight": 1420,
+        "mainWidth": 1200,
+        "minVisualWidth": 522,
+        "pairColumns": [
+          "522px 522px"
+        ],
+        "studioColumns": []
+      },
+      "overflow": false,
+      "duplicateIds": 0,
+      "unlabeledInputs": 0,
+      "unnamedSvg": 0,
+      "headingCount": 1,
+      "contrast": {
+        "--ink/--bg": 14.95,
+        "--muted/--bg": 8.95,
+        "--accent/--bg": 10.25,
+        "--ink/--surface": 13.45,
+        "--muted/--surface": 8.05,
+        "--accent/--surface": 9.22
+      },
+      "brokenLabels": 0,
+      "critic": {
+        "version": 1,
+        "findings": [],
+        "figures": [
+          {
+            "where": "ch2w-title ch2w-desc",
+            "width": 522,
+            "labels": 11,
+            "minLabelPx": 12.05
+          },
+          {
+            "where": "ch3w-title ch3w-desc",
+            "width": 522,
+            "labels": 9,
+            "minLabelPx": 12.85
+          }
+        ],
+        "headingPx": 43,
+        "bodyPx": 16
+      }
+    },
+    "interaction": [],
+    "issues": [],
+    "screenshot": "baseline-1280-dark.png",
+    "screenshot_sha256": "e9572b4bfcb42e3af93c32b590a7bc21c7aea5913eb1148d1c6285e86f3a60d2",
+    "html_sha256": "bed79c3203f82a49b197f06f051d84600fcc25de62fb376686b08f6a6336d9ee",
+    "passed": true
+  }
+]

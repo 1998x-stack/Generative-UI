@@ -1,0 +1,118 @@
+{
+  "version": "4.0.0",
+  "source_sha256": "0cd3fe9a548c623ff0a574f50b46cad784c2d07a94ccbdc509cedbc7a2d8828f",
+  "goal": "compare",
+  "goal_source": "inferred",
+  "mobile_first": false,
+  "mode": "static_only",
+  "browser_error": null,
+  "candidates": [
+    {
+      "variant": "flow",
+      "context": {
+        "profile": "editorial",
+        "mode": "page",
+        "variant": "flow",
+        "goal": "compare",
+        "types": [
+          "chart",
+          "comparison",
+          "metrics",
+          "note",
+          "sources",
+          "text"
+        ]
+      },
+      "content_gate": true,
+      "browser_gate": "not_run",
+      "diagnostics": null,
+      "html": "flow/baseline.html",
+      "html_sha256": "564ffbd335ee7e78d79afdfe8f1cd018d9e2cd9d6c88c2fe2c32b862498eca28",
+      "memory_matches": [],
+      "accepted_recipes": []
+    },
+    {
+      "variant": "focus",
+      "context": {
+        "profile": "editorial",
+        "mode": "page",
+        "variant": "focus",
+        "goal": "compare",
+        "types": [
+          "chart",
+          "comparison",
+          "metrics",
+          "note",
+          "sources",
+          "text"
+        ]
+      },
+      "content_gate": true,
+      "browser_gate": "not_run",
+      "diagnostics": null,
+      "html": "focus/baseline.html",
+      "html_sha256": "4843cccf3dbb2cab2777650c0a7a21ab513dc281abfd0f14ea3825ad3eeae289",
+      "memory_matches": [],
+      "accepted_recipes": []
+    },
+    {
+      "variant": "rail",
+      "context": {
+        "profile": "editorial",
+        "mode": "page",
+        "variant": "rail",
+        "goal": "compare",
+        "types": [
+          "chart",
+          "comparison",
+          "metrics",
+          "note",
+          "sources",
+          "text"
+        ]
+      },
+      "content_gate": true,
+      "browser_gate": "not_run",
+      "diagnostics": null,
+      "html": "rail/baseline.html",
+      "html_sha256": "71d65ec08f53900fa867d7f70870aa7669f86f86bb8373b39bf405f9b20e30d5",
+      "memory_matches": [],
+      "accepted_recipes": []
+    },
+    {
+      "variant": "spread",
+      "context": {
+        "profile": "editorial",
+        "mode": "page",
+        "variant": "spread",
+        "goal": "compare",
+        "types": [
+          "chart",
+          "comparison",
+          "metrics",
+          "note",
+          "sources",
+          "text"
+        ]
+      },
+      "content_gate": true,
+      "browser_gate": "not_run",
+      "diagnostics": null,
+      "html": "spread/baseline.html",
+      "html_sha256": "bed79c3203f82a49b197f06f051d84600fcc25de62fb376686b08f6a6336d9ee",
+      "memory_matches": [],
+      "accepted_recipes": []
+    }
+  ],
+  "attempts": [],
+  "selection": null,
+  "status": "unverified_no_selection",
+  "aesthetic_score": null,
+  "communication_effect": null,
+  "visual_review": "not_performed",
+  "thresholds": {
+    "svg_font_css_px": 11,
+    "html_font_css_px": 12
+  },
+  "note": "Measured geometry + explicit goal policy, not aesthetic ranking; warnings are diagnostic proxies."
+}

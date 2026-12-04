@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Offline browser checks + screenshots. Not a substitute for visual inspection."""
-import argparse, json, os, shutil, sys
+import argparse, json, os, shutil, sys, hashlib
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -36,6 +36,7 @@ def review(files,out):
                         if checks[k]:issues.append(f'{k}: {checks[k]}')
                     if checks['headingCount']!=1:issues.append('expected exactly one h1')
                     if any(v<4.5 for v in checks['contrast'].values()):issues.append('token contrast below 4.5')
+                    checks['critic']=page.evaluate((Path(__file__).resolve().parents[1]/'assets/critic.js').read_text(encoding='utf-8'))
                     shot=out/f'{file.stem}-{width}-{theme}.png';page.screenshot(path=str(shot),full_page=True,animations='disabled')
                     interaction=[]
                     for w in page.locator('[data-quadratic]').all():
@@ -68,7 +69,7 @@ def review(files,out):
                         interaction.append('checkpoint keyboard reveal/close')
                     if errors:issues+=errors
                     if network:issues.append('external requests: '+str(network))
-                    results.append(dict(file=file.name,width=width,theme=theme,checks=checks,interaction=interaction,issues=issues,screenshot=shot.name,passed=not issues))
+                    results.append(dict(file=file.name,width=width,theme=theme,checks=checks,interaction=interaction,issues=issues,screenshot=shot.name,screenshot_sha256=hashlib.sha256(shot.read_bytes()).hexdigest(),html_sha256=hashlib.sha256(file.read_bytes()).hexdigest(),passed=not issues))
                     print(f'{file.name} {width} {theme}: {"PASS" if not issues else issues}',flush=True);ctx.close()
         browser.close()
     (out/'browser-report.json').write_text(json.dumps(results,indent=2),encoding='utf-8');return results

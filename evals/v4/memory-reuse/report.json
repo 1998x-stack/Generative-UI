@@ -1,0 +1,739 @@
+{
+  "version": "4.0.0",
+  "source_sha256": "0989b0637713b6dce7e07723499752ddb978a89ce6e3bbbf0f6828daa95824db",
+  "goal": "explore",
+  "goal_source": "explicit",
+  "mobile_first": false,
+  "mode": "browser_geometry",
+  "browser_error": null,
+  "candidates": [
+    {
+      "variant": "flow",
+      "context": {
+        "profile": "lesson",
+        "mode": "embed",
+        "variant": "flow",
+        "goal": "explore",
+        "types": [
+          "checkpoint",
+          "note",
+          "quadratic",
+          "table"
+        ]
+      },
+      "content_gate": true,
+      "browser_gate": "passed",
+      "diagnostics": {
+        "counts": {
+          "SVG_OVERLAP": 0,
+          "SVG_OUTSIDE": 0,
+          "SVG_SMALL": 0,
+          "HTML_SMALL": 0
+        },
+        "by_case": {
+          "360-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "360-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          }
+        },
+        "observations": [],
+        "penalty": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "html": "flow/round-1-math-label-plus.html",
+      "html_sha256": "9c91cbf316540b6ce5d8c278de2d1a0d6da0b507f3c50d10aa1970630ed46867",
+      "memory_matches": [],
+      "accepted_recipes": [
+        "math-label-plus"
+      ],
+      "evidence": "flow/round-1-math-label-plus-evidence/browser-report.json"
+    },
+    {
+      "variant": "focus",
+      "context": {
+        "profile": "lesson",
+        "mode": "embed",
+        "variant": "focus",
+        "goal": "explore",
+        "types": [
+          "checkpoint",
+          "note",
+          "quadratic",
+          "table"
+        ]
+      },
+      "content_gate": true,
+      "browser_gate": "passed",
+      "diagnostics": {
+        "counts": {
+          "SVG_OVERLAP": 0,
+          "SVG_OUTSIDE": 0,
+          "SVG_SMALL": 0,
+          "HTML_SMALL": 0
+        },
+        "by_case": {
+          "360-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "360-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          }
+        },
+        "observations": [],
+        "penalty": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "html": "focus/round-1-math-label-plus.html",
+      "html_sha256": "383e7fde72a638e342aa634b7d06cdc8e161f4eefb6e39e74f3e28af74a85bbe",
+      "memory_matches": [],
+      "accepted_recipes": [
+        "math-label-plus"
+      ],
+      "evidence": "focus/round-1-math-label-plus-evidence/browser-report.json"
+    },
+    {
+      "variant": "studio",
+      "context": {
+        "profile": "lesson",
+        "mode": "embed",
+        "variant": "studio",
+        "goal": "explore",
+        "types": [
+          "checkpoint",
+          "note",
+          "quadratic",
+          "table"
+        ]
+      },
+      "content_gate": true,
+      "browser_gate": "passed",
+      "diagnostics": {
+        "counts": {
+          "SVG_OVERLAP": 0,
+          "SVG_OUTSIDE": 0,
+          "SVG_SMALL": 0,
+          "HTML_SMALL": 0
+        },
+        "by_case": {
+          "360-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "360-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          }
+        },
+        "observations": [],
+        "penalty": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "html": "studio/round-1-math-label-plus.html",
+      "html_sha256": "dc55f3f83e428539a00a7fa38d506c0f4ef40d5bcbee20d4889151f177c16cc7",
+      "memory_matches": [
+        "596399e14e4d488e87f2"
+      ],
+      "accepted_recipes": [
+        "math-label-plus"
+      ],
+      "evidence": "studio/round-1-math-label-plus-evidence/browser-report.json"
+    }
+  ],
+  "attempts": [
+    {
+      "variant": "flow",
+      "context": {
+        "profile": "lesson",
+        "mode": "embed",
+        "variant": "flow",
+        "goal": "explore",
+        "types": [
+          "checkpoint",
+          "note",
+          "quadratic",
+          "table"
+        ]
+      },
+      "recipe": "math-label-plus",
+      "before_html": "flow/baseline.html",
+      "before_sha256": "0308fbec0db0cf5fc1956ae87724324051f14ae7dbd3cbda263fff05f322fcf6",
+      "before_evidence": "flow/baseline-evidence/browser-report.json",
+      "before": {
+        "counts": {
+          "SVG_OVERLAP": 0,
+          "SVG_OUTSIDE": 0,
+          "SVG_SMALL": 24,
+          "HTML_SMALL": 0
+        },
+        "by_case": {
+          "360-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 12,
+            "HTML_SMALL": 0
+          },
+          "360-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 12,
+            "HTML_SMALL": 0
+          },
+          "768-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          }
+        },
+        "observations": [
+          {
+            "case": "360-light",
+            "code": "SVG_SMALL",
+            "where": "q0-t q0-d",
+            "detail": {
+              "count": 12,
+              "minPx": 10.07,
+              "sample": [
+                "-5",
+                "-2.2",
+                "-3",
+                "5.49"
+              ]
+            }
+          },
+          {
+            "case": "360-dark",
+            "code": "SVG_SMALL",
+            "where": "q0-t q0-d",
+            "detail": {
+              "count": 12,
+              "minPx": 10.07,
+              "sample": [
+                "-5",
+                "-2.2",
+                "-3",
+                "5.49"
+              ]
+            }
+          }
+        ],
+        "penalty": [
+          0,
+          0,
+          24,
+          0
+        ]
+      },
+      "after_html": "flow/round-1-math-label-plus.html",
+      "after_sha256": "9c91cbf316540b6ce5d8c278de2d1a0d6da0b507f3c50d10aa1970630ed46867",
+      "after_evidence": "flow/round-1-math-label-plus-evidence/browser-report.json",
+      "after": {
+        "counts": {
+          "SVG_OVERLAP": 0,
+          "SVG_OUTSIDE": 0,
+          "SVG_SMALL": 0,
+          "HTML_SMALL": 0
+        },
+        "by_case": {
+          "360-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "360-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          }
+        },
+        "observations": [],
+        "penalty": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "after_gate": "passed",
+      "accepted": true
+    },
+    {
+      "variant": "focus",
+      "context": {
+        "profile": "lesson",
+        "mode": "embed",
+        "variant": "focus",
+        "goal": "explore",
+        "types": [
+          "checkpoint",
+          "note",
+          "quadratic",
+          "table"
+        ]
+      },
+      "recipe": "math-label-plus",
+      "before_html": "focus/baseline.html",
+      "before_sha256": "b697a77e42a03a96ad39d81a2940028e6cc315e193c858a3b4b2766609bfd1df",
+      "before_evidence": "focus/baseline-evidence/browser-report.json",
+      "before": {
+        "counts": {
+          "SVG_OVERLAP": 0,
+          "SVG_OUTSIDE": 0,
+          "SVG_SMALL": 24,
+          "HTML_SMALL": 0
+        },
+        "by_case": {
+          "360-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 12,
+            "HTML_SMALL": 0
+          },
+          "360-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 12,
+            "HTML_SMALL": 0
+          },
+          "768-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          }
+        },
+        "observations": [
+          {
+            "case": "360-light",
+            "code": "SVG_SMALL",
+            "where": "q0-t q0-d",
+            "detail": {
+              "count": 12,
+              "minPx": 10.93,
+              "sample": [
+                "-5",
+                "-2.2",
+                "-3",
+                "5.49"
+              ]
+            }
+          },
+          {
+            "case": "360-dark",
+            "code": "SVG_SMALL",
+            "where": "q0-t q0-d",
+            "detail": {
+              "count": 12,
+              "minPx": 10.93,
+              "sample": [
+                "-5",
+                "-2.2",
+                "-3",
+                "5.49"
+              ]
+            }
+          }
+        ],
+        "penalty": [
+          0,
+          0,
+          24,
+          0
+        ]
+      },
+      "after_html": "focus/round-1-math-label-plus.html",
+      "after_sha256": "383e7fde72a638e342aa634b7d06cdc8e161f4eefb6e39e74f3e28af74a85bbe",
+      "after_evidence": "focus/round-1-math-label-plus-evidence/browser-report.json",
+      "after": {
+        "counts": {
+          "SVG_OVERLAP": 0,
+          "SVG_OUTSIDE": 0,
+          "SVG_SMALL": 0,
+          "HTML_SMALL": 0
+        },
+        "by_case": {
+          "360-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "360-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          }
+        },
+        "observations": [],
+        "penalty": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "after_gate": "passed",
+      "accepted": true
+    },
+    {
+      "variant": "studio",
+      "context": {
+        "profile": "lesson",
+        "mode": "embed",
+        "variant": "studio",
+        "goal": "explore",
+        "types": [
+          "checkpoint",
+          "note",
+          "quadratic",
+          "table"
+        ]
+      },
+      "recipe": "math-label-plus",
+      "before_html": "studio/baseline.html",
+      "before_sha256": "8b5151e241b3bf71a9f61d0db797e7386c60c1aaa4bc3b9d99cbdf383e3d7eb1",
+      "before_evidence": "studio/baseline-evidence/browser-report.json",
+      "before": {
+        "counts": {
+          "SVG_OVERLAP": 0,
+          "SVG_OUTSIDE": 0,
+          "SVG_SMALL": 24,
+          "HTML_SMALL": 0
+        },
+        "by_case": {
+          "360-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 12,
+            "HTML_SMALL": 0
+          },
+          "360-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 12,
+            "HTML_SMALL": 0
+          },
+          "768-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          }
+        },
+        "observations": [
+          {
+            "case": "360-light",
+            "code": "SVG_SMALL",
+            "where": "q0-t q0-d",
+            "detail": {
+              "count": 12,
+              "minPx": 10.07,
+              "sample": [
+                "-5",
+                "-2.2",
+                "-3",
+                "5.49"
+              ]
+            }
+          },
+          {
+            "case": "360-dark",
+            "code": "SVG_SMALL",
+            "where": "q0-t q0-d",
+            "detail": {
+              "count": 12,
+              "minPx": 10.07,
+              "sample": [
+                "-5",
+                "-2.2",
+                "-3",
+                "5.49"
+              ]
+            }
+          }
+        ],
+        "penalty": [
+          0,
+          0,
+          24,
+          0
+        ]
+      },
+      "after_html": "studio/round-1-math-label-plus.html",
+      "after_sha256": "dc55f3f83e428539a00a7fa38d506c0f4ef40d5bcbee20d4889151f177c16cc7",
+      "after_evidence": "studio/round-1-math-label-plus-evidence/browser-report.json",
+      "after": {
+        "counts": {
+          "SVG_OVERLAP": 0,
+          "SVG_OUTSIDE": 0,
+          "SVG_SMALL": 0,
+          "HTML_SMALL": 0
+        },
+        "by_case": {
+          "360-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "360-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          }
+        },
+        "observations": [],
+        "penalty": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "after_gate": "passed",
+      "accepted": true
+    }
+  ],
+  "selection": "studio",
+  "status": "verified_rule_preference",
+  "aesthetic_score": null,
+  "communication_effect": null,
+  "visual_review": "not_performed",
+  "thresholds": {
+    "svg_font_css_px": 11,
+    "html_font_css_px": 12
+  },
+  "note": "Measured geometry + explicit goal policy, not aesthetic ranking; warnings are diagnostic proxies."
+}

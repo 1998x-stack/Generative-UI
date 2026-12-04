@@ -3,7 +3,7 @@ name: generative-ui-skill
 description: >-
   Design and build polished, accessible, responsive, self-contained HTML and SVG visual explanations, interactive lessons, research reports, dashboards, business cases, mathematical visualizations and embeddable widgets. Use when asked to visualize, explain visually, generate HTML/SVG, build interactive charts or create a professional design artifact; not for ordinary text responses or when a specific output medium excludes HTML.
 metadata:
-  version: "3.0.0"
+  version: "4.0.0"
   category: design-visualization
   output: html-svg
 compatibility: Python 3.10+; jsonschema for schema validation; optional Playwright and Chromium for browser quality gates. Generated HTML requires only a modern browser.
@@ -28,6 +28,9 @@ Run `python scripts/design-review.py spec.json` for explainable preflight warnin
 
 ## Multi-candidate design search (v3)
 For a complex artifact or explicit design optimization, read [design competition](references/design-competition.md) and [competition rubric](evals/competition-rubric.md). Freeze the shared JSON source. Run `python scripts/compete.py spec.json --out competition --browser --goal compare` (choose goal narrative/compare/explore/reference/overview; omit to infer and disclose the inference). Inspect `competition/index.html` and the screenshots. `--mobile-first` changes rule priority. A rule preference is provisional, not a visual winner. If you can inspect all eligible candidates, run `python scripts/select-design.py competition/report.json --template --out competition/review.json`, fill each rating with observed evidence and reviewer identity/kind, then run with `--review competition/review.json --out competition/selection.json`. If you cannot inspect screenshots, leave ratings blank and report that visual selection is pending. Preserve source, units, qualifiers, reading order, and controls. Any hard-gate failure excludes the candidate; repair then rerun. Store genuine Reflexion observations and tests, not invented improvements.
+
+## Evidence-first critic and design memory (v4)
+For complex design or explicit refinement, prefer [critic and memory](references/critic-and-memory.md). Run `python scripts/critic.py spec.json --out fresh-run --goal compare --rounds 1` with Chromium. No multimodal model is required. When no browser exists, run `--static-only`, keep selection unverified, and disclose limitations. Geometry diagnostics are not beauty scores. Fix through allowlisted recipes, test all widths/themes, reject regressions, keep source frozen. Optionally retrieve explicitly approved local recipes with `--memory memory/approved.json`; re-test every reuse. Never silently promote memory. For actual human/vision reviews use `scripts/visual_adapter.py`, bind observations to screenshot digests, and do not claim visual selection when review was not performed. See `evals/reflexion-v4.md` for actual experiments.
 
 ## Workflow (Plan → Compose → Render → Inspect → Refine → Deliver)
 

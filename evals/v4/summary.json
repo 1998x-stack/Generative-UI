@@ -1,0 +1,74 @@
+{
+  "unit_tests": 59,
+  "unit_passed": 59,
+  "integration_checks": {
+    "approve_idempotent": true,
+    "retrieval": true,
+    "revocation": true,
+    "invalid_attempt_rejected": true,
+    "external_manifest_three_candidates": true,
+    "blank_review_rejected": true,
+    "external_tie_preserved": true,
+    "stale_manifest_rejected": true,
+    "stale_memory_evidence_rejected": true
+  },
+  "runs": [
+    {
+      "run": "research-report",
+      "mode": "browser_geometry",
+      "candidates": 4,
+      "browser_cases": 24,
+      "passed": 24,
+      "attempts": 0,
+      "accepted": 0,
+      "selection": "spread",
+      "small_label_warnings_before": 0,
+      "small_label_warnings_after": 0,
+      "memory_matches": 0
+    },
+    {
+      "run": "interactive-math",
+      "mode": "browser_geometry",
+      "candidates": 3,
+      "browser_cases": 36,
+      "passed": 36,
+      "attempts": 3,
+      "accepted": 3,
+      "selection": "studio",
+      "small_label_warnings_before": 72,
+      "small_label_warnings_after": 0,
+      "memory_matches": 0
+    },
+    {
+      "run": "memory-reuse",
+      "mode": "browser_geometry",
+      "candidates": 3,
+      "browser_cases": 36,
+      "passed": 36,
+      "attempts": 3,
+      "accepted": 3,
+      "selection": "studio",
+      "small_label_warnings_before": 72,
+      "small_label_warnings_after": 0,
+      "memory_matches": 1
+    },
+    {
+      "run": "static-only",
+      "mode": "static_only",
+      "candidates": 4,
+      "browser_cases": 0,
+      "passed": 0,
+      "attempts": 0,
+      "accepted": 0,
+      "selection": null,
+      "small_label_warnings_before": 0,
+      "small_label_warnings_after": 0,
+      "memory_matches": 0
+    }
+  ],
+  "browser_cases": 96,
+  "browser_passed": 96,
+  "visual_model_calls": 0,
+  "aesthetic_score": null,
+  "communication_effect": null
+}

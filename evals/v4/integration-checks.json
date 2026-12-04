@@ -1,0 +1,11 @@
+{
+  "approve_idempotent": true,
+  "retrieval": true,
+  "revocation": true,
+  "invalid_attempt_rejected": true,
+  "external_manifest_three_candidates": true,
+  "blank_review_rejected": true,
+  "external_tie_preserved": true,
+  "stale_manifest_rejected": true,
+  "stale_memory_evidence_rejected": true
+}

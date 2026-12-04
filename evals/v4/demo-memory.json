@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "context": {
+        "profile": "lesson",
+        "mode": "embed",
+        "variant": "studio",
+        "goal": "explore",
+        "types": [
+          "checkpoint",
+          "note",
+          "quadratic",
+          "table"
+        ]
+      },
+      "recipe": "math-label-plus",
+      "source_sha256": "33f83cad930b21ce65bce99182891eb38190f27ccc98afcc684d48f4608ac262",
+      "report_sha256": "a4ec2267c28086662202864d40106b7abbfe061dedf117b7d56b91c555bf75f2",
+      "evidence_sha256": [
+        "7b3f90e312f2e65329140a8c67a43a77e2ebcccfac540858b102eac5f142a7f8",
+        "facb3b18c4d5feff1978e0515d443244e8486725d06f14284f1d80643f4e8800"
+      ],
+      "before": {
+        "SVG_OVERLAP": 0,
+        "SVG_OUTSIDE": 0,
+        "SVG_SMALL": 24,
+        "HTML_SMALL": 0
+      },
+      "after": {
+        "SVG_OVERLAP": 0,
+        "SVG_OUTSIDE": 0,
+        "SVG_SMALL": 0,
+        "HTML_SMALL": 0
+      },
+      "status": "approved",
+      "id": "596399e14e4d488e87f2"
+    }
+  ]
+}

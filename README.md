@@ -1,3 +1,16 @@
+# V4.0.0 — evidence-first design critic
+
+No vision model required. The default path uses real browser geometry and bounded CSS trials; no browser falls back to explicitly unverified static preflight. Human or vision agent review is optional through a digest-bound manifest. Local, approval-based design memory prioritizes tested recipes without bypassing fresh validation.
+
+```bash
+python scripts/critic.py examples/specs/interactive-math.json --out new-run --goal explore --rounds 1
+python scripts/critic.py examples/specs/research-report.json --out static-run --static-only
+```
+
+See [V4 manual](references/critic-and-memory.md), [Reflexion log](evals/reflexion-v4.md), and `evals/v4/` for actual evidence. The older V1–V3 sections and tooling below remain available. No external services or API keys are needed. The default critic does not measure beauty or learning outcomes.
+
+---
+
 # Generative UI Skill · v3.0.0
 
 独立的 Agent Skill：面向研究报告、教学、数学、系统架构、数据图表、商业案例与嵌入式可视化。遵循公开 Agent Skills 文件约定；不声称复制 ChatGPT 私有技术。

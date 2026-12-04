@@ -1,0 +1,169 @@
+{
+  "report_sha256": "a4ec2267c28086662202864d40106b7abbfe061dedf117b7d56b91c555bf75f2",
+  "kind": "",
+  "reviewer": "",
+  "reviews": [
+    {
+      "variant": "flow",
+      "html_sha256": "46cb3dbb01297867680fe4d46373c150f3e53756079215663a6bc941d68ac663",
+      "evidence_sha256": "81038e32426952d43f44a3756cebd1e5749fe7ca8c8f898e8a83369645f141e6",
+      "screenshots": [
+        {
+          "path": "flow/round-1-math-label-plus-evidence/round-1-math-label-plus-360-light.png",
+          "sha256": "4fadf04651a36797c205a54a42762e7f380c3b5fe6a7317120e002764b5ffb83"
+        },
+        {
+          "path": "flow/round-1-math-label-plus-evidence/round-1-math-label-plus-360-dark.png",
+          "sha256": "a528046a8656d5f38008bf3d2f8d05857be42c9a9c4571046ef5ea43a986d6af"
+        },
+        {
+          "path": "flow/round-1-math-label-plus-evidence/round-1-math-label-plus-768-light.png",
+          "sha256": "c0ad9549e038b2affdf439fdcad8c3adf7265710174d1606e0ee5226168c7f30"
+        },
+        {
+          "path": "flow/round-1-math-label-plus-evidence/round-1-math-label-plus-768-dark.png",
+          "sha256": "e40359e806a03a26f01988d7571d1dc8d6e96592e00d50bd9857f0ffe21df6e8"
+        },
+        {
+          "path": "flow/round-1-math-label-plus-evidence/round-1-math-label-plus-1280-light.png",
+          "sha256": "5fc6066b60427f07166936976cd621c9bda05b019537169006d75f50bf38b53d"
+        },
+        {
+          "path": "flow/round-1-math-label-plus-evidence/round-1-math-label-plus-1280-dark.png",
+          "sha256": "8173656504b255e435278cf6f11c718bfb983e63b6c7dd0c699e12f6753b6b6a"
+        }
+      ],
+      "ratings": {
+        "hierarchy": {
+          "score": null,
+          "observation": ""
+        },
+        "composition": {
+          "score": null,
+          "observation": ""
+        },
+        "legibility": {
+          "score": null,
+          "observation": ""
+        },
+        "communication": {
+          "score": null,
+          "observation": ""
+        },
+        "task_fit": {
+          "score": null,
+          "observation": ""
+        }
+      },
+      "veto": []
+    },
+    {
+      "variant": "focus",
+      "html_sha256": "8bb0a4f6b3ace901f4306142036aa42425b03354fdbbca6f2f62f6201aefaa20",
+      "evidence_sha256": "f8f2c364bdff081dc6fb334d5767d4732b5c28c71b718e9eb797c3238fe6477d",
+      "screenshots": [
+        {
+          "path": "focus/round-1-math-label-plus-evidence/round-1-math-label-plus-360-light.png",
+          "sha256": "2c1ea5f62617853fd1265e0aef00bfe33050dd214b9cb6123efed4437b1c7b83"
+        },
+        {
+          "path": "focus/round-1-math-label-plus-evidence/round-1-math-label-plus-360-dark.png",
+          "sha256": "3bea14432fea6f9528d1dd041534a25603838329e3db23da0401580016b75352"
+        },
+        {
+          "path": "focus/round-1-math-label-plus-evidence/round-1-math-label-plus-768-light.png",
+          "sha256": "248d87823405d29f805196c84bf44b02d530e69aa09ba87e83d8682e8565b25d"
+        },
+        {
+          "path": "focus/round-1-math-label-plus-evidence/round-1-math-label-plus-768-dark.png",
+          "sha256": "54cf16e4cbdaf78d9b0589e01f31c7eb0a11e1124ed0d4ffe9d9e11f2293c3f9"
+        },
+        {
+          "path": "focus/round-1-math-label-plus-evidence/round-1-math-label-plus-1280-light.png",
+          "sha256": "0e2e57896d28ac0a7542b7f8ce5c4706f41c29e9f9222ce4b4ed415ce5a1344d"
+        },
+        {
+          "path": "focus/round-1-math-label-plus-evidence/round-1-math-label-plus-1280-dark.png",
+          "sha256": "4877c88faff3587c61181c9d9522be1ef743160b3dcf024c73bcaad3b6c2c3ae"
+        }
+      ],
+      "ratings": {
+        "hierarchy": {
+          "score": null,
+          "observation": ""
+        },
+        "composition": {
+          "score": null,
+          "observation": ""
+        },
+        "legibility": {
+          "score": null,
+          "observation": ""
+        },
+        "communication": {
+          "score": null,
+          "observation": ""
+        },
+        "task_fit": {
+          "score": null,
+          "observation": ""
+        }
+      },
+      "veto": []
+    },
+    {
+      "variant": "studio",
+      "html_sha256": "cd848685ea2314866769a78cf562e267090def8778324bf09b353920907f1d97",
+      "evidence_sha256": "facb3b18c4d5feff1978e0515d443244e8486725d06f14284f1d80643f4e8800",
+      "screenshots": [
+        {
+          "path": "studio/round-1-math-label-plus-evidence/round-1-math-label-plus-360-light.png",
+          "sha256": "4fadf04651a36797c205a54a42762e7f380c3b5fe6a7317120e002764b5ffb83"
+        },
+        {
+          "path": "studio/round-1-math-label-plus-evidence/round-1-math-label-plus-360-dark.png",
+          "sha256": "a528046a8656d5f38008bf3d2f8d05857be42c9a9c4571046ef5ea43a986d6af"
+        },
+        {
+          "path": "studio/round-1-math-label-plus-evidence/round-1-math-label-plus-768-light.png",
+          "sha256": "76355773f93ac766ee178b9f47f99a6dad2f283214d38bbe10cc20ae2d2e76f6"
+        },
+        {
+          "path": "studio/round-1-math-label-plus-evidence/round-1-math-label-plus-768-dark.png",
+          "sha256": "3f1a2398354bc419ec2a90fe4e9c23c086afb77ac644cf038aa5c7ac7518656a"
+        },
+        {
+          "path": "studio/round-1-math-label-plus-evidence/round-1-math-label-plus-1280-light.png",
+          "sha256": "71dcc4e0827cd6e146050328b01fafcf6410ea2181f20339d625bb41deee53a7"
+        },
+        {
+          "path": "studio/round-1-math-label-plus-evidence/round-1-math-label-plus-1280-dark.png",
+          "sha256": "2ed16443c8a7dd8b562a72d3c85d84ee0299821fe8dfc2837a91c1f1a166c68d"
+        }
+      ],
+      "ratings": {
+        "hierarchy": {
+          "score": null,
+          "observation": ""
+        },
+        "composition": {
+          "score": null,
+          "observation": ""
+        },
+        "legibility": {
+          "score": null,
+          "observation": ""
+        },
+        "communication": {
+          "score": null,
+          "observation": ""
+        },
+        "task_fit": {
+          "score": null,
+          "observation": ""
+        }
+      },
+      "veto": []
+    }
+  ]
+}

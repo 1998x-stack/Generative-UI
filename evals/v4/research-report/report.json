@@ -1,0 +1,330 @@
+{
+  "version": "4.0.0",
+  "source_sha256": "0cd3fe9a548c623ff0a574f50b46cad784c2d07a94ccbdc509cedbc7a2d8828f",
+  "goal": "compare",
+  "goal_source": "explicit",
+  "mobile_first": false,
+  "mode": "browser_geometry",
+  "browser_error": null,
+  "candidates": [
+    {
+      "variant": "flow",
+      "context": {
+        "profile": "editorial",
+        "mode": "page",
+        "variant": "flow",
+        "goal": "compare",
+        "types": [
+          "chart",
+          "comparison",
+          "metrics",
+          "note",
+          "sources",
+          "text"
+        ]
+      },
+      "content_gate": true,
+      "browser_gate": "passed",
+      "diagnostics": {
+        "counts": {
+          "SVG_OVERLAP": 0,
+          "SVG_OUTSIDE": 0,
+          "SVG_SMALL": 0,
+          "HTML_SMALL": 0
+        },
+        "by_case": {
+          "360-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "360-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          }
+        },
+        "observations": [],
+        "penalty": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "html": "flow/baseline.html",
+      "html_sha256": "564ffbd335ee7e78d79afdfe8f1cd018d9e2cd9d6c88c2fe2c32b862498eca28",
+      "memory_matches": [],
+      "accepted_recipes": [],
+      "evidence": "flow/baseline-evidence/browser-report.json"
+    },
+    {
+      "variant": "focus",
+      "context": {
+        "profile": "editorial",
+        "mode": "page",
+        "variant": "focus",
+        "goal": "compare",
+        "types": [
+          "chart",
+          "comparison",
+          "metrics",
+          "note",
+          "sources",
+          "text"
+        ]
+      },
+      "content_gate": true,
+      "browser_gate": "passed",
+      "diagnostics": {
+        "counts": {
+          "SVG_OVERLAP": 0,
+          "SVG_OUTSIDE": 0,
+          "SVG_SMALL": 0,
+          "HTML_SMALL": 0
+        },
+        "by_case": {
+          "360-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "360-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          }
+        },
+        "observations": [],
+        "penalty": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "html": "focus/baseline.html",
+      "html_sha256": "4843cccf3dbb2cab2777650c0a7a21ab513dc281abfd0f14ea3825ad3eeae289",
+      "memory_matches": [],
+      "accepted_recipes": [],
+      "evidence": "focus/baseline-evidence/browser-report.json"
+    },
+    {
+      "variant": "rail",
+      "context": {
+        "profile": "editorial",
+        "mode": "page",
+        "variant": "rail",
+        "goal": "compare",
+        "types": [
+          "chart",
+          "comparison",
+          "metrics",
+          "note",
+          "sources",
+          "text"
+        ]
+      },
+      "content_gate": true,
+      "browser_gate": "passed",
+      "diagnostics": {
+        "counts": {
+          "SVG_OVERLAP": 0,
+          "SVG_OUTSIDE": 0,
+          "SVG_SMALL": 0,
+          "HTML_SMALL": 0
+        },
+        "by_case": {
+          "360-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "360-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          }
+        },
+        "observations": [],
+        "penalty": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "html": "rail/baseline.html",
+      "html_sha256": "71d65ec08f53900fa867d7f70870aa7669f86f86bb8373b39bf405f9b20e30d5",
+      "memory_matches": [],
+      "accepted_recipes": [],
+      "evidence": "rail/baseline-evidence/browser-report.json"
+    },
+    {
+      "variant": "spread",
+      "context": {
+        "profile": "editorial",
+        "mode": "page",
+        "variant": "spread",
+        "goal": "compare",
+        "types": [
+          "chart",
+          "comparison",
+          "metrics",
+          "note",
+          "sources",
+          "text"
+        ]
+      },
+      "content_gate": true,
+      "browser_gate": "passed",
+      "diagnostics": {
+        "counts": {
+          "SVG_OVERLAP": 0,
+          "SVG_OUTSIDE": 0,
+          "SVG_SMALL": 0,
+          "HTML_SMALL": 0
+        },
+        "by_case": {
+          "360-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "360-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "768-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-light": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          },
+          "1280-dark": {
+            "SVG_OVERLAP": 0,
+            "SVG_OUTSIDE": 0,
+            "SVG_SMALL": 0,
+            "HTML_SMALL": 0
+          }
+        },
+        "observations": [],
+        "penalty": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "html": "spread/baseline.html",
+      "html_sha256": "bed79c3203f82a49b197f06f051d84600fcc25de62fb376686b08f6a6336d9ee",
+      "memory_matches": [],
+      "accepted_recipes": [],
+      "evidence": "spread/baseline-evidence/browser-report.json"
+    }
+  ],
+  "attempts": [],
+  "selection": "spread",
+  "status": "verified_rule_preference",
+  "aesthetic_score": null,
+  "communication_effect": null,
+  "visual_review": "not_performed",
+  "thresholds": {
+    "svg_font_css_px": 11,
+    "html_font_css_px": 12
+  },
+  "note": "Measured geometry + explicit goal policy, not aesthetic ranking; warnings are diagnostic proxies."
+}
