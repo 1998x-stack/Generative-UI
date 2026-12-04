@@ -4,5 +4,9 @@
   "browser_passed": true,
   "browser_cases": 30,
   "manual_visual_score": null,
-  "browser_pass_count": 30
+  "browser_pass_count": 30,
+  "unit_count": 30,
+  "unit_pass_count": 30,
+  "release": "2.0.0",
+  "human_communication_study": false
 }

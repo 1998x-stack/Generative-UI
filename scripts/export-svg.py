@@ -10,8 +10,8 @@ from components.diagrams.render import render as diagram
 def export(doc,index,theme):
     validate(doc);s=doc['sections'][index];fn={'chart':chart,'diagram':diagram}.get(s['type'])
     if fn is None:raise ValueError('Only static chart and diagram sections support SVG export')
-    html=fn(s,index,doc['lang']);svg=re.search(r'<svg\b.*?</svg>',html,re.S).group();css=(ROOT/'tokens/light.css').read_text()+(ROOT/'tokens/base.css').read_text()
-    if theme=='dark':css+=re.search(r':root\{[^}]+\}',(ROOT/'tokens/dark.css').read_text()).group()
+    html=fn(s,index,doc['lang']);svg=re.search(r'<svg\b.*?</svg>',html,re.S).group();css=(ROOT/'tokens/light.css').read_text()+(ROOT/'tokens/base.css').read_text()+(ROOT/'tokens/art-direction.css').read_text()
+    if theme=='dark':css+=':root{--quiet-fill:#a0b8af}'+re.search(r':root\{[^}]+\}',(ROOT/'tokens/dark.css').read_text()).group()
     svg=svg.replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" ',1);idx=svg.index('>')+1
     # Native SVG standalone background + styles; add series key as SVG text for charts.
     style='<style><![CDATA['+css+']]></style>';bg='<rect width="100%" height="100%" fill="var(--surface)"/>'

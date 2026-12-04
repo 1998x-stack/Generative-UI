@@ -43,7 +43,34 @@ class RendererTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             p=Path(t)/'x.json';p.write_text('{"version":1,"version":2}');self.assertRaises(ValueError,load,p)
     def test_multi_widgets(self):
-        d=self.spec('interactive-math');d['sections'].append(copy.deepcopy(d['sections'][0]));html=render(d);self.assertIn('id="q0-a"',html);self.assertIn('id="q3-a"',html)
+        d=self.spec('interactive-math');d['sections'].append(copy.deepcopy(d['sections'][0]));html=render(d);self.assertIn('id="q0-a"',html);self.assertIn(f'id="q{len(d["sections"])-1}-a"',html)
     def test_csp(self):
         html=render(self.spec());self.assertIn("connect-src 'none'",html);self.assertNotIn('<script src=',html)
+    def test_legacy_compatibility(self):
+        d=self.spec(); [d.pop(k,None) for k in ('profile','kicker','takeaway')]; self.assertIn('profile-editorial',render(d))
+    def test_profile_enum(self):
+        d=self.spec();d['profile']='unknown';self.invalid(d)
+    def test_takeaway_escape(self):
+        d=self.spec();d['takeaway']='<script>test</script>';self.assertIn('&lt;script&gt;test',render(d))
+    def test_checkpoint_escape(self):
+        d=self.spec('interactive-math');d['sections'][-1]['answer']='<script>test</script>';self.assertIn('&lt;script&gt;test',render(d))
+    def test_checkpoint_native_disclosure(self):
+        d=self.spec('interactive-math');self.assertIn('<details class="checkpoint">',render(d))
+    def test_focus_bounds(self):
+        d=self.spec();d['sections'][2]['focus']=11;self.invalid(d)
+    def test_linear_x_reject_category(self):
+        d=self.spec();d['sections'][3]['labels'][1]='two';self.invalid(d)
+    def test_linear_x_reject_reverse(self):
+        d=self.spec();d['sections'][3]['labels']=['1','4','2','8','16'];self.invalid(d)
+    def test_linear_x_reject_bar(self):
+        d=self.spec();d['sections'][2]['xScale']='linear';self.invalid(d)
+    def test_linear_x_true_positions(self):
+        import re
+        d=self.spec();html=render(d);svg=re.search(r'<svg[^>]*aria-labelledby="ch3w-title ch3w-desc".*?</svg>',html,re.S).group();xs=[float(x) for x in re.findall(r'<circle cx="([\d.]+)"[^>]*r="3"',svg)];self.assertEqual(len(xs),5);self.assertAlmostEqual((xs[4]-xs[3])/(xs[1]-xs[0]),8,places=2)
+    def test_chart_direct_values(self):
+        self.assertIn('class="bar-label"',render(self.spec()))
+    def test_root_markers(self):
+        self.assertIn('data-root-markers',render(self.spec('interactive-math')))
+    def test_feedback_mobile(self):
+        self.assertIn('Review ↩ Plan',render(self.spec('agent-harness')))
 if __name__=='__main__':unittest.main()

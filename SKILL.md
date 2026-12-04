@@ -3,7 +3,7 @@ name: generative-ui-skill
 description: >-
   Design and build polished, accessible, responsive, self-contained HTML and SVG visual explanations, interactive lessons, research reports, dashboards, business cases, mathematical visualizations and embeddable widgets. Use when asked to visualize, explain visually, generate HTML/SVG, build interactive charts or create a professional design artifact; not for ordinary text responses or when a specific output medium excludes HTML.
 metadata:
-  version: "1.0.0"
+  version: "2.0.0"
   category: design-visualization
   output: html-svg
 compatibility: Python 3.10+; jsonschema for schema validation; optional Playwright and Chromium for browser quality gates. Generated HTML requires only a modern browser.
@@ -20,6 +20,11 @@ Build useful, restrained, trustworthy visual experiences. Treat interface design
 - For embed requests, use `mode: embed`, no fake application chrome, no full-page hero. State which sandbox permissions are needed. Do not claim native ChatGPT integration.
 - Preserve requested language, sources, factual values, units, and uncertainty. Never manufacture data or citations; clearly label illustrative data.
 - Report actual validation, browser widths, interaction checks and remaining issues; do not claim visual review or accessibility conformance if not performed.
+
+## Art direction and communication contract (v2)
+Read [art direction](references/art-direction.md) and [communication design](references/communication-design.md). For complex work fill [design brief](evals/design-brief-template.md). Choose `editorial`, `technical`, or `lesson` profile; add an evidence-backed takeaway or guiding question, and place each reading cue beside the relevant visual. For teaching use predict → manipulate → observe → explain → transfer. Use `checkpoint` only when self-check adds value. For numeric x values use `xScale: linear` rather than misleading equal spacing. For qualitative comparison do not introduce arbitrary color preference.
+
+Run `python scripts/design-review.py spec.json` for explainable preflight warnings; it does not measure beauty or comprehension. Follow [Reflexion](references/reflexion.md) and [communication rubric](evals/communication-rubric.md): save baseline, critique, patch, re-test, persist supported general rules. Report real verification, not invented scores.
 
 ## Workflow (Plan → Compose → Render → Inspect → Refine → Deliver)
 

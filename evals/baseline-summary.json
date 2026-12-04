@@ -1,0 +1,8 @@
+{
+  "unit_passed": true,
+  "browser_requested": true,
+  "browser_passed": true,
+  "browser_cases": 30,
+  "manual_visual_score": null,
+  "browser_pass_count": 30
+}

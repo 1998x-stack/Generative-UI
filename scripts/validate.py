@@ -25,6 +25,12 @@ def validate(doc):
             for z in s['series']:
                 if len(z['values'])!=len(s['labels']):fail('series/labels length mismatch')
                 if any(not math.isfinite(v) for v in z['values']):fail('nonfinite number')
+            if 'focus' in s and s['focus']>=len(s['labels']):fail('focus index outside labels')
+            if s.get('xScale')=='linear':
+                if s['kind']!='line':fail('linear x scale requires line chart')
+                try: xx=[float(v) for v in s['labels']]
+                except ValueError:fail('linear x labels must be numbers')
+                if any(not math.isfinite(v) for v in xx) or any(b<=a for a,b in zip(xx,xx[1:])) or not math.isfinite(xx[-1]-xx[0]):fail('linear x labels must be finite and strictly increasing with finite span')
             vals=[v for z in s['series'] for v in z['values']]
             if 0 < (max(max(vals),0)-min(min(vals),0) if s['kind']=='bar' else max(vals)-min(vals)) < 1e-9:fail('numeric span too small; rescale data and unit')
         if t=='table' and any(len(r)!=len(s['columns']) for r in s['rows']):fail('row width mismatch')

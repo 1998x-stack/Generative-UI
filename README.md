@@ -1,12 +1,19 @@
-# Generative UI Skill · v1.0.0
+# Generative UI Skill · v2.0.0
 
 独立的 Agent Skill：面向研究报告、教学、数学、系统架构、数据图表、商业案例与嵌入式可视化。遵循公开 Agent Skills 文件约定；不声称复制 ChatGPT 私有技术。
+
+## v2.0.0 — Art Direction + Communication + Reflexion
+- 三种构图 profile，标题/结论/局部阅读提示；对称比较、中文排版与视觉节奏优化。
+- 真实数值横轴、稀疏图表直接标注、显式重点；数学实根标记、迁移问题及原生解析折叠。
+- 新增设计预检、传播评估规范、反思日志及前后截图。旧 schema v1 仍兼容。
+- 30/30 单元测试，30/30 Chromium 场景；无真实用户传播效果试验，无自动审美评分。
 
 ## 快速使用
 
 ```bash
 python -m pip install -r requirements.txt
 python scripts/validate.py examples/specs/research-report.json
+python scripts/design-review.py examples/specs/research-report.json
 python scripts/render.py examples/specs/research-report.json -o report.html
 python scripts/evaluate.py
 # 可选浏览器评测

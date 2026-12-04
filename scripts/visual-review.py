@@ -47,10 +47,21 @@ def review(files,out):
                         if w.locator('[data-vertex-text]').inner_text()!='(-8, -20)':issues.append('extreme vertex incorrect')
                         for el,val in [(a,'1'),(b,'0'),(c,'0')]:el.evaluate('(el,v)=>{el.value=v;el.dispatchEvent(new Event("input",{bubbles:true}));}',val)
                         if w.locator('[data-roots]').inner_text()!='1':issues.append('double root incorrect')
+                        if w.locator('[data-root-markers] circle').count()!=1:issues.append('double root marker incorrect')
+                        c.evaluate('(el)=>{el.value=2;el.dispatchEvent(new Event("input",{bubbles:true}));}')
+                        if w.locator('[data-root-markers] circle').count()!=0:issues.append('nonreal root marker incorrect')
                         w.locator('[data-reset]').click()
                         if [x.input_value() for x in (a,b,c)]!=orig:issues.append('reset failed')
                         if w.locator('[data-equation]').inner_text()!=orig_eq:issues.append('reset readout failed')
                         interaction=['keyboard update','discriminant','extreme vertex','double root','reset']
+                    for cp in page.locator('details.checkpoint').all():
+                        summary=cp.locator('summary');answer=cp.locator('p');
+                        if answer.is_visible():issues.append('answer initially visible')
+                        summary.focus();summary.press('Enter')
+                        if not answer.is_visible():issues.append('checkpoint did not reveal')
+                        summary.press('Enter')
+                        if answer.is_visible():issues.append('checkpoint did not close')
+                        interaction.append('checkpoint keyboard reveal/close')
                     if errors:issues+=errors
                     if network:issues.append('external requests: '+str(network))
                     results.append(dict(file=file.name,width=width,theme=theme,checks=checks,interaction=interaction,issues=issues,screenshot=shot.name,passed=not issues))

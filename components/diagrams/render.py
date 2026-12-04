@@ -17,8 +17,9 @@ def render(s,i,lang):
     for n,x,y in out:
         a.append(f'<rect x="{x-88}" y="{y}" width="176" height="64" rx="8" class="{"node-emphasis" if y==15 else "node"}"/><text x="{x}" y="{y+25 if n.get("detail") else y+37}" text-anchor="middle" class="node-text" style="font-size:15px">{e(n["label"])}</text>')
         if n.get('detail'):a.append(f'<text x="{x}" y="{y+46}" text-anchor="middle" style="font-size:12px">{e(n["detail"])}</text>')
-    lookup={n['id']:n['label'] for layer in layers for n in layer}; connections=''.join(f'<li>{e(lookup[z["from"]])} → {e(lookup[z["to"]])}{" (feedback)" if z.get("feedback") else ""}</li>' for z in s['edges'])
+    lookup={n['id']:n['label'] for layer in layers for n in layer}; connections=''.join(f'<li>{e(lookup[z["from"]])} → {e(lookup[z["to"]])}{("（反馈）" if lang=="zh-CN" else " (feedback)") if z.get("feedback") else ""}</li>' for z in s['edges'])
     mobile='<div class="diagram-mobile">'+''.join('<div class="diagram-layer">'+''.join(f'<div><strong>{e(n["label"])}</strong><small>{e(n.get("detail",""))}</small></div>' for n in layer)+'</div>' for layer in layers)+'</div>'
-    mobile=mobile[:-6]+f'<p class="subtle">{"分层概览；具体连接如下。" if lang=="zh-CN" else "Layer overview; exact connections below."}</p><ul class="subtle">{connections}</ul></div>'
+    feedback=''.join(f'<p class="diagram-feedback">{"反馈：" if lang=="zh-CN" else "Feedback: "}{e(lookup[z["from"]])} ↩ {e(lookup[z["to"]])}</p>' for z in s['edges'] if z.get('feedback'))
+    mobile=mobile[:-6]+feedback+f'<p class="subtle">{"分层概览；具体连接如下。" if lang=="zh-CN" else "Layer overview; exact connections below."}</p><ul class="subtle">{connections}</ul></div>'
     body='<div class="chart-viewport"><div class="diagram-wide">'+''.join(a)+'</svg></div>'+mobile+'</div>'+f'<p class="subtle">{e(s["caption"])}</p><details><summary>{"查看连接关系" if lang=="zh-CN" else "View connections"}</summary><ul>{connections}</ul></details>'
     return section(s,body,'panel')

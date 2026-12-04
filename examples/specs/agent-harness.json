@@ -2,7 +2,7 @@
   "version": 1,
   "lang": "zh-CN",
   "mode": "embed",
-  "title": "Agent Harness：从执行到反思",
+  "title": "Agent Harness：验证失败，回到规划",
   "subtitle": "一次任务如何经过规划、调用、校验和反馈。",
   "sections": [
     {
@@ -72,7 +72,8 @@
           "feedback": true
         }
       ],
-      "caption": "失败时回到规划；只有验证通过才交付。虚线表示有界反馈。"
+      "caption": "失败时回到规划；只有验证通过才交付。虚线表示有界反馈。",
+      "insight": "实线代表正常执行；虚线表示 Review 失败后返回 Plan。"
     },
     {
       "type": "table",
@@ -110,5 +111,8 @@
       "title": "安全边界",
       "body": "工具输入、外部文档和模型输出都是不可信数据；授权应由宿主系统控制。"
     }
-  ]
+  ],
+  "profile": "technical",
+  "kicker": "系统设计 / 执行机制",
+  "takeaway": "Review 不是装饰性的末尾总结，而是决定任务是否交付的质量门禁。"
 }

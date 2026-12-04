@@ -1,0 +1,13 @@
+# Design brief (fill before render)
+- Audience and prior knowledge:
+- Reading context / viewport:
+- User question and intended action:
+- One takeaway or guiding question:
+- Evidence, uncertainty and data provenance:
+- Narrative sequence:
+- Visual grammar and rationale:
+- Profile and focal point:
+- Interaction (input → meaningful output):
+- Misinterpretation risks:
+- Comprehension and transfer test:
+- Required artifact and verification:

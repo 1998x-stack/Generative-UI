@@ -1,22 +1,35 @@
+test_chart_direct_values (test_renderer.RendererTests.test_chart_direct_values) ... ok
 test_chart_duplicate (test_renderer.RendererTests.test_chart_duplicate) ... ok
 test_chart_length (test_renderer.RendererTests.test_chart_length) ... ok
 test_chart_negative_constant_and_zero (test_renderer.RendererTests.test_chart_negative_constant_and_zero) ... ok
+test_checkpoint_escape (test_renderer.RendererTests.test_checkpoint_escape) ... ok
+test_checkpoint_native_disclosure (test_renderer.RendererTests.test_checkpoint_native_disclosure) ... ok
 test_csp (test_renderer.RendererTests.test_csp) ... ok
 test_duplicate_keys (test_renderer.RendererTests.test_duplicate_keys) ... ok
 test_duplicate_node (test_renderer.RendererTests.test_duplicate_node) ... ok
 test_examples (test_renderer.RendererTests.test_examples) ... ok
 test_feedback_direction (test_renderer.RendererTests.test_feedback_direction) ... ok
+test_feedback_mobile (test_renderer.RendererTests.test_feedback_mobile) ... ok
+test_focus_bounds (test_renderer.RendererTests.test_focus_bounds) ... ok
+test_legacy_compatibility (test_renderer.RendererTests.test_legacy_compatibility) ... ok
+test_linear_x_reject_bar (test_renderer.RendererTests.test_linear_x_reject_bar) ... ok
+test_linear_x_reject_category (test_renderer.RendererTests.test_linear_x_reject_category) ... ok
+test_linear_x_reject_reverse (test_renderer.RendererTests.test_linear_x_reject_reverse) ... ok
+test_linear_x_true_positions (test_renderer.RendererTests.test_linear_x_true_positions) ... ok
 test_multi_widgets (test_renderer.RendererTests.test_multi_widgets) ... ok
 test_nonfinite (test_renderer.RendererTests.test_nonfinite) ... ok
+test_profile_enum (test_renderer.RendererTests.test_profile_enum) ... ok
 test_quadratic_zero_a (test_renderer.RendererTests.test_quadratic_zero_a) ... ok
+test_root_markers (test_renderer.RendererTests.test_root_markers) ... ok
 test_script_escape (test_renderer.RendererTests.test_script_escape) ... ok
 test_table_width (test_renderer.RendererTests.test_table_width) ... ok
+test_takeaway_escape (test_renderer.RendererTests.test_takeaway_escape) ... ok
 test_unknown_component (test_renderer.RendererTests.test_unknown_component) ... ok
 test_unknown_field (test_renderer.RendererTests.test_unknown_field) ... ok
 test_unknown_node (test_renderer.RendererTests.test_unknown_node) ... ok
 test_unknown_top (test_renderer.RendererTests.test_unknown_top) ... ok
 
 ----------------------------------------------------------------------
-Ran 17 tests in 0.038s
+Ran 30 tests in 0.062s
 
 OK
