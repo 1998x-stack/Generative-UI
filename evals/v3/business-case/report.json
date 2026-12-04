@@ -1,0 +1,225 @@
+{
+  "version": "3.0.0",
+  "title": "商业案例：自建还是采购？",
+  "source_sha256": "5854d24e6827e0ca60f26b317ef55fe2c5eed03f8728b42051a9013e86e83f40",
+  "goal": "narrative",
+  "goal_source": "inferred",
+  "mobile_first": false,
+  "candidates": [
+    {
+      "variant": "flow",
+      "content_gate": true,
+      "source_sha256": "5854d24e6827e0ca60f26b317ef55fe2c5eed03f8728b42051a9013e86e83f40",
+      "browser_gate": "passed",
+      "html": "flow.html",
+      "html_sha256": "1a57578240c336fe5c421e097caa035032ec688d0dc68580d52f4a15fb458f8a",
+      "strategy": "保持逐段阅读与原始节奏。",
+      "browser_cases": 6,
+      "browser_passed_cases": 6,
+      "issues": [],
+      "geometry": [
+        {
+          "width": 360,
+          "theme": "light",
+          "documentHeight": 2040,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 360,
+          "theme": "dark",
+          "documentHeight": 2040,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "light",
+          "documentHeight": 1832,
+          "mainWidth": 768,
+          "minVisualWidth": 691,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "dark",
+          "documentHeight": 1832,
+          "mainWidth": 768,
+          "minVisualWidth": 691,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "light",
+          "documentHeight": 1987,
+          "mainWidth": 1000,
+          "minVisualWidth": 780,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "dark",
+          "documentHeight": 1987,
+          "mainWidth": 1000,
+          "minVisualWidth": 780,
+          "pairColumns": [],
+          "studioColumns": []
+        }
+      ]
+    },
+    {
+      "variant": "focus",
+      "content_gate": true,
+      "source_sha256": "5854d24e6827e0ca60f26b317ef55fe2c5eed03f8728b42051a9013e86e83f40",
+      "browser_gate": "passed",
+      "html": "focus.html",
+      "html_sha256": "7bb02935054048a6e90eb47847f590d1d0944055d1f517437818c7c8b5c8a2c6",
+      "strategy": "突出主图与阅读节奏，减少容器装饰。",
+      "browser_cases": 6,
+      "browser_passed_cases": 6,
+      "issues": [],
+      "geometry": [
+        {
+          "width": 360,
+          "theme": "light",
+          "documentHeight": 2039,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 360,
+          "theme": "dark",
+          "documentHeight": 2039,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "light",
+          "documentHeight": 1866,
+          "mainWidth": 768,
+          "minVisualWidth": 691,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "dark",
+          "documentHeight": 1866,
+          "mainWidth": 768,
+          "minVisualWidth": 691,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "light",
+          "documentHeight": 2128,
+          "mainWidth": 1000,
+          "minVisualWidth": 780,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "dark",
+          "documentHeight": 2128,
+          "mainWidth": 1000,
+          "minVisualWidth": 780,
+          "pairColumns": [],
+          "studioColumns": []
+        }
+      ]
+    },
+    {
+      "variant": "rail",
+      "content_gate": true,
+      "source_sha256": "5854d24e6827e0ca60f26b317ef55fe2c5eed03f8728b42051a9013e86e83f40",
+      "browser_gate": "passed",
+      "html": "rail.html",
+      "html_sha256": "2eb636a6ea50fb986e2c43d6e5b8acebcac3b937b694ec1ff808a1100cb728b1",
+      "strategy": "宽屏将导语与主体并置；窄屏恢复顺序。",
+      "browser_cases": 6,
+      "browser_passed_cases": 6,
+      "issues": [],
+      "geometry": [
+        {
+          "width": 360,
+          "theme": "light",
+          "documentHeight": 2040,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 360,
+          "theme": "dark",
+          "documentHeight": 2040,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "light",
+          "documentHeight": 1832,
+          "mainWidth": 768,
+          "minVisualWidth": 691,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "dark",
+          "documentHeight": 1832,
+          "mainWidth": 768,
+          "minVisualWidth": 691,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "light",
+          "documentHeight": 1711,
+          "mainWidth": 1240,
+          "minVisualWidth": 726,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "dark",
+          "documentHeight": 1711,
+          "mainWidth": 1240,
+          "minVisualWidth": 726,
+          "pairColumns": [],
+          "studioColumns": []
+        }
+      ]
+    }
+  ],
+  "eligible_ranking": [
+    "flow",
+    "focus",
+    "rail"
+  ],
+  "policy_preference": "flow",
+  "selection_status": "policy_preference_pending_visual_review",
+  "browser_error": null,
+  "visual_score": null,
+  "communication_effect": null,
+  "manual_review_required": true
+}

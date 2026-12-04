@@ -1,0 +1,139 @@
+{
+  "kind": "agent_visual_review",
+  "reviewer": "",
+  "source_sha256": "0cd3fe9a548c623ff0a574f50b46cad784c2d07a94ccbdc509cedbc7a2d8828f",
+  "reviews": [
+    {
+      "variant": "flow",
+      "html_sha256": "564ffbd335ee7e78d79afdfe8f1cd018d9e2cd9d6c88c2fe2c32b862498eca28",
+      "screenshots": [
+        "screenshots/flow-360-light.png",
+        "screenshots/flow-360-dark.png",
+        "screenshots/flow-1280-light.png",
+        "screenshots/flow-1280-dark.png"
+      ],
+      "ratings": {
+        "hierarchy": {
+          "score": null,
+          "evidence": ""
+        },
+        "composition": {
+          "score": null,
+          "evidence": ""
+        },
+        "legibility": {
+          "score": null,
+          "evidence": ""
+        },
+        "communication": {
+          "score": null,
+          "evidence": ""
+        },
+        "task_fit": {
+          "score": null,
+          "evidence": ""
+        }
+      },
+      "veto": []
+    },
+    {
+      "variant": "focus",
+      "html_sha256": "4843cccf3dbb2cab2777650c0a7a21ab513dc281abfd0f14ea3825ad3eeae289",
+      "screenshots": [
+        "screenshots/focus-360-light.png",
+        "screenshots/focus-360-dark.png",
+        "screenshots/focus-1280-light.png",
+        "screenshots/focus-1280-dark.png"
+      ],
+      "ratings": {
+        "hierarchy": {
+          "score": null,
+          "evidence": ""
+        },
+        "composition": {
+          "score": null,
+          "evidence": ""
+        },
+        "legibility": {
+          "score": null,
+          "evidence": ""
+        },
+        "communication": {
+          "score": null,
+          "evidence": ""
+        },
+        "task_fit": {
+          "score": null,
+          "evidence": ""
+        }
+      },
+      "veto": []
+    },
+    {
+      "variant": "rail",
+      "html_sha256": "71d65ec08f53900fa867d7f70870aa7669f86f86bb8373b39bf405f9b20e30d5",
+      "screenshots": [
+        "screenshots/rail-360-light.png",
+        "screenshots/rail-360-dark.png",
+        "screenshots/rail-1280-light.png",
+        "screenshots/rail-1280-dark.png"
+      ],
+      "ratings": {
+        "hierarchy": {
+          "score": null,
+          "evidence": ""
+        },
+        "composition": {
+          "score": null,
+          "evidence": ""
+        },
+        "legibility": {
+          "score": null,
+          "evidence": ""
+        },
+        "communication": {
+          "score": null,
+          "evidence": ""
+        },
+        "task_fit": {
+          "score": null,
+          "evidence": ""
+        }
+      },
+      "veto": []
+    },
+    {
+      "variant": "spread",
+      "html_sha256": "bed79c3203f82a49b197f06f051d84600fcc25de62fb376686b08f6a6336d9ee",
+      "screenshots": [
+        "screenshots/spread-360-light.png",
+        "screenshots/spread-360-dark.png",
+        "screenshots/spread-1280-light.png",
+        "screenshots/spread-1280-dark.png"
+      ],
+      "ratings": {
+        "hierarchy": {
+          "score": null,
+          "evidence": ""
+        },
+        "composition": {
+          "score": null,
+          "evidence": ""
+        },
+        "legibility": {
+          "score": null,
+          "evidence": ""
+        },
+        "communication": {
+          "score": null,
+          "evidence": ""
+        },
+        "task_fit": {
+          "score": null,
+          "evidence": ""
+        }
+      },
+      "veto": []
+    }
+  ]
+}

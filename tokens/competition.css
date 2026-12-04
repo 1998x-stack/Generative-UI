@@ -1,0 +1,17 @@
+/* Independent layout policies. No content moves in DOM; no color changes. */
+body.variant-rail main{max-width:1240px}
+@media(min-width:1100px){body.page.variant-rail main{display:grid;grid-template-columns:minmax(230px,1fr) minmax(0,2.25fr);gap:clamp(32px,5vw,70px);align-items:start}body.page.variant-rail header{border-bottom:0;border-inline-end:1px solid var(--line);padding:0 24px 0 0;margin:0}body.page.variant-rail h1{font-size:clamp(28px,3vw,38px)}body.page.variant-rail header .takeaway{font-size:16px}}
+body.variant-spread main{max-width:1200px}
+body.variant-spread .pair{display:grid;gap:var(--section-gap);min-width:0}
+@media(min-width:1000px){body.page.variant-spread .pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start}body.page.variant-spread .pair>section{min-width:0}}
+body.variant-focus .stack{gap:clamp(24px,4vw,48px)}
+body.variant-focus .stack>section:not(.panel):not(.metrics){max-width:68ch}
+body.variant-focus .stack>.panel{border:0;border-block:1px solid var(--line);border-radius:0;padding:24px 0;background:transparent}
+body.variant-focus .stack>.panel>h2{font-size:clamp(20px,2.5vw,27px)}
+body.variant-focus .diagram-wide .figure{max-width:650px;margin-inline:auto}
+body.variant-studio [data-quadratic]{container-type:inline-size}
+@media(min-width:720px){body.variant-studio [data-quadratic]{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:24px;align-items:start}body.variant-studio [data-quadratic]>.actions{grid-column:1/-1}body.variant-studio [data-quadratic]>.figure{grid-column:1;grid-row:2/4}body.variant-studio [data-quadratic]>.controls{grid-column:2;grid-row:2;margin-top:8px}body.variant-studio [data-quadratic]>.readout{grid-column:2;grid-row:3;grid-template-columns:repeat(2,minmax(0,1fr))}body.variant-studio [data-quadratic]>.plot-legend{grid-column:1/-1;grid-row:4}body.variant-studio [data-quadratic]>.subtle{grid-column:1/-1;grid-row:5;margin-top:12px}body.variant-studio .control{grid-template-columns:60px minmax(0,1fr) 40px;gap:8px}}
+@media print{body.variant-rail main,body.variant-spread .pair,body.variant-studio [data-quadratic]{display:block!important}}
+/* Reflexion round 2: preserve legibility of smaller SVGs in a two-panel spread. */
+@media(min-width:1000px){body.page.variant-spread .pair .chart-wide .figure text{font-size:16px}body.page.variant-spread .pair .chart-wide .figure .bar-label{font-size:15px}}
+@media(min-width:720px){body.variant-focus [data-quadratic]>.figure{max-width:480px;margin-inline:auto}}

@@ -1,0 +1,73 @@
+{
+  "kind": "agent_visual_review",
+  "reviewer": "",
+  "source_sha256": "062376fcf65a4af9c0ffa8a6f948fa479491fda34432fe500bdb44b024a5c3df",
+  "reviews": [
+    {
+      "variant": "flow",
+      "html_sha256": "9b218ad0fbee173b3d56d72dce98f0ab85c45f88e22ef1c36776f4ecd93146fd",
+      "screenshots": [
+        "screenshots/flow-360-light.png",
+        "screenshots/flow-360-dark.png",
+        "screenshots/flow-1280-light.png",
+        "screenshots/flow-1280-dark.png"
+      ],
+      "ratings": {
+        "hierarchy": {
+          "score": null,
+          "evidence": ""
+        },
+        "composition": {
+          "score": null,
+          "evidence": ""
+        },
+        "legibility": {
+          "score": null,
+          "evidence": ""
+        },
+        "communication": {
+          "score": null,
+          "evidence": ""
+        },
+        "task_fit": {
+          "score": null,
+          "evidence": ""
+        }
+      },
+      "veto": []
+    },
+    {
+      "variant": "focus",
+      "html_sha256": "90b1ea2140c4449b5196e9c2a55324d147d88b0ae0606b3bc4e24b0b3b2f7cc4",
+      "screenshots": [
+        "screenshots/focus-360-light.png",
+        "screenshots/focus-360-dark.png",
+        "screenshots/focus-1280-light.png",
+        "screenshots/focus-1280-dark.png"
+      ],
+      "ratings": {
+        "hierarchy": {
+          "score": null,
+          "evidence": ""
+        },
+        "composition": {
+          "score": null,
+          "evidence": ""
+        },
+        "legibility": {
+          "score": null,
+          "evidence": ""
+        },
+        "communication": {
+          "score": null,
+          "evidence": ""
+        },
+        "task_fit": {
+          "score": null,
+          "evidence": ""
+        }
+      },
+      "veto": []
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+test_all_variants_preserve_content (test_competition.CompetitionTests.test_all_variants_preserve_content) ... ok
+test_digest_stable (test_competition.CompetitionTests.test_digest_stable) ... ok
+test_embed_no_rail_or_spread (test_competition.CompetitionTests.test_embed_no_rail_or_spread) ... ok
+test_inapplicable_spread_large_chart (test_competition.CompetitionTests.test_inapplicable_spread_large_chart) ... ok
+test_incomplete_browser_coverage (test_competition.CompetitionTests.test_incomplete_browser_coverage) ... ok
+test_rank_and_fail_closed (test_competition.CompetitionTests.test_rank_and_fail_closed) ... ok
+test_spread_pair (test_competition.CompetitionTests.test_spread_pair) ... ok
+test_studio_eligibility (test_competition.CompetitionTests.test_studio_eligibility) ... ok
+test_unknown_variant_rejected (test_competition.CompetitionTests.test_unknown_variant_rejected) ... ok
+test_unverified_no_winner (test_competition.CompetitionTests.test_unverified_no_winner) ... ok
+test_chart_direct_values (test_renderer.RendererTests.test_chart_direct_values) ... ok
+test_chart_duplicate (test_renderer.RendererTests.test_chart_duplicate) ... ok
+test_chart_length (test_renderer.RendererTests.test_chart_length) ... ok
+test_chart_negative_constant_and_zero (test_renderer.RendererTests.test_chart_negative_constant_and_zero) ... ok
+test_checkpoint_escape (test_renderer.RendererTests.test_checkpoint_escape) ... ok
+test_checkpoint_native_disclosure (test_renderer.RendererTests.test_checkpoint_native_disclosure) ... ok
+test_csp (test_renderer.RendererTests.test_csp) ... ok
+test_duplicate_keys (test_renderer.RendererTests.test_duplicate_keys) ... ok
+test_duplicate_node (test_renderer.RendererTests.test_duplicate_node) ... ok
+test_examples (test_renderer.RendererTests.test_examples) ... ok
+test_feedback_direction (test_renderer.RendererTests.test_feedback_direction) ... ok
+test_feedback_mobile (test_renderer.RendererTests.test_feedback_mobile) ... ok
+test_focus_bounds (test_renderer.RendererTests.test_focus_bounds) ... ok
+test_legacy_compatibility (test_renderer.RendererTests.test_legacy_compatibility) ... ok
+test_linear_x_reject_bar (test_renderer.RendererTests.test_linear_x_reject_bar) ... ok
+test_linear_x_reject_category (test_renderer.RendererTests.test_linear_x_reject_category) ... ok
+test_linear_x_reject_reverse (test_renderer.RendererTests.test_linear_x_reject_reverse) ... ok
+test_linear_x_true_positions (test_renderer.RendererTests.test_linear_x_true_positions) ... ok
+test_multi_widgets (test_renderer.RendererTests.test_multi_widgets) ... ok
+test_nonfinite (test_renderer.RendererTests.test_nonfinite) ... ok
+test_profile_enum (test_renderer.RendererTests.test_profile_enum) ... ok
+test_quadratic_zero_a (test_renderer.RendererTests.test_quadratic_zero_a) ... ok
+test_root_markers (test_renderer.RendererTests.test_root_markers) ... ok
+test_script_escape (test_renderer.RendererTests.test_script_escape) ... ok
+test_table_width (test_renderer.RendererTests.test_table_width) ... ok
+test_takeaway_escape (test_renderer.RendererTests.test_takeaway_escape) ... ok
+test_unknown_component (test_renderer.RendererTests.test_unknown_component) ... ok
+test_unknown_field (test_renderer.RendererTests.test_unknown_field) ... ok
+test_unknown_node (test_renderer.RendererTests.test_unknown_node) ... ok
+test_unknown_top (test_renderer.RendererTests.test_unknown_top) ... ok
+test_invalid_rating (test_selection.SelectionTests.test_invalid_rating) ... ok
+test_missing_evidence (test_selection.SelectionTests.test_missing_evidence) ... ok
+test_missing_review (test_selection.SelectionTests.test_missing_review) ... ok
+test_rank (test_selection.SelectionTests.test_rank) ... ok
+test_stale_html (test_selection.SelectionTests.test_stale_html) ... ok
+test_tie (test_selection.SelectionTests.test_tie) ... ok
+test_veto (test_selection.SelectionTests.test_veto) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 0.127s
+
+OK

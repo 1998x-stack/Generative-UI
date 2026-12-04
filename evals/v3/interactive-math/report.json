@@ -1,0 +1,261 @@
+{
+  "version": "3.0.0",
+  "title": "二次函数：看懂三个系数",
+  "source_sha256": "33f83cad930b21ce65bce99182891eb38190f27ccc98afcc684d48f4608ac262",
+  "goal": "explore",
+  "goal_source": "inferred",
+  "mobile_first": false,
+  "candidates": [
+    {
+      "variant": "flow",
+      "content_gate": true,
+      "source_sha256": "33f83cad930b21ce65bce99182891eb38190f27ccc98afcc684d48f4608ac262",
+      "browser_gate": "passed",
+      "html": "flow.html",
+      "html_sha256": "de9c51cd4cc016d28301de61dbcbe55ab6aaff6563c296c039aa73fa8da6172a",
+      "strategy": "保持逐段阅读与原始节奏。",
+      "browser_cases": 6,
+      "browser_passed_cases": 6,
+      "issues": [],
+      "geometry": [
+        {
+          "width": 360,
+          "theme": "light",
+          "documentHeight": 1511,
+          "mainWidth": 360,
+          "minVisualWidth": 302,
+          "pairColumns": [],
+          "studioColumns": [
+            "none"
+          ]
+        },
+        {
+          "width": 360,
+          "theme": "dark",
+          "documentHeight": 1511,
+          "mainWidth": 360,
+          "minVisualWidth": 302,
+          "pairColumns": [],
+          "studioColumns": [
+            "none"
+          ]
+        },
+        {
+          "width": 768,
+          "theme": "light",
+          "documentHeight": 1635,
+          "mainWidth": 768,
+          "minVisualWidth": 540,
+          "pairColumns": [],
+          "studioColumns": [
+            "none"
+          ]
+        },
+        {
+          "width": 768,
+          "theme": "dark",
+          "documentHeight": 1635,
+          "mainWidth": 768,
+          "minVisualWidth": 540,
+          "pairColumns": [],
+          "studioColumns": [
+            "none"
+          ]
+        },
+        {
+          "width": 1280,
+          "theme": "light",
+          "documentHeight": 1678,
+          "mainWidth": 780,
+          "minVisualWidth": 540,
+          "pairColumns": [],
+          "studioColumns": [
+            "none"
+          ]
+        },
+        {
+          "width": 1280,
+          "theme": "dark",
+          "documentHeight": 1678,
+          "mainWidth": 780,
+          "minVisualWidth": 540,
+          "pairColumns": [],
+          "studioColumns": [
+            "none"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "focus",
+      "content_gate": true,
+      "source_sha256": "33f83cad930b21ce65bce99182891eb38190f27ccc98afcc684d48f4608ac262",
+      "browser_gate": "passed",
+      "html": "focus.html",
+      "html_sha256": "b8fcdc540b4d0aeb5755b26e3cd27dc045f31fc30f67e08ebe52b4eaadceeed1",
+      "strategy": "突出主图与阅读节奏，减少容器装饰。",
+      "browser_cases": 6,
+      "browser_passed_cases": 6,
+      "issues": [],
+      "geometry": [
+        {
+          "width": 360,
+          "theme": "light",
+          "documentHeight": 1551,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [],
+          "studioColumns": [
+            "none"
+          ]
+        },
+        {
+          "width": 360,
+          "theme": "dark",
+          "documentHeight": 1551,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [],
+          "studioColumns": [
+            "none"
+          ]
+        },
+        {
+          "width": 768,
+          "theme": "light",
+          "documentHeight": 1600,
+          "mainWidth": 768,
+          "minVisualWidth": 480,
+          "pairColumns": [],
+          "studioColumns": [
+            "none"
+          ]
+        },
+        {
+          "width": 768,
+          "theme": "dark",
+          "documentHeight": 1600,
+          "mainWidth": 768,
+          "minVisualWidth": 480,
+          "pairColumns": [],
+          "studioColumns": [
+            "none"
+          ]
+        },
+        {
+          "width": 1280,
+          "theme": "light",
+          "documentHeight": 1695,
+          "mainWidth": 780,
+          "minVisualWidth": 480,
+          "pairColumns": [],
+          "studioColumns": [
+            "none"
+          ]
+        },
+        {
+          "width": 1280,
+          "theme": "dark",
+          "documentHeight": 1695,
+          "mainWidth": 780,
+          "minVisualWidth": 480,
+          "pairColumns": [],
+          "studioColumns": [
+            "none"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "studio",
+      "content_gate": true,
+      "source_sha256": "33f83cad930b21ce65bce99182891eb38190f27ccc98afcc684d48f4608ac262",
+      "browser_gate": "passed",
+      "html": "studio.html",
+      "html_sha256": "e08a45fc3612d9a167d39dc29e6a287bb026f57a832adc1b6a832421da53cb2f",
+      "strategy": "宽屏图形和参数同屏；窄屏顺序展开。",
+      "browser_cases": 6,
+      "browser_passed_cases": 6,
+      "issues": [],
+      "geometry": [
+        {
+          "width": 360,
+          "theme": "light",
+          "documentHeight": 1511,
+          "mainWidth": 360,
+          "minVisualWidth": 302,
+          "pairColumns": [],
+          "studioColumns": [
+            "none"
+          ]
+        },
+        {
+          "width": 360,
+          "theme": "dark",
+          "documentHeight": 1511,
+          "mainWidth": 360,
+          "minVisualWidth": 302,
+          "pairColumns": [],
+          "studioColumns": [
+            "none"
+          ]
+        },
+        {
+          "width": 768,
+          "theme": "light",
+          "documentHeight": 1296,
+          "mainWidth": 768,
+          "minVisualWidth": 358,
+          "pairColumns": [],
+          "studioColumns": [
+            "357.781px 298.156px"
+          ]
+        },
+        {
+          "width": 768,
+          "theme": "dark",
+          "documentHeight": 1296,
+          "mainWidth": 768,
+          "minVisualWidth": 358,
+          "pairColumns": [],
+          "studioColumns": [
+            "357.781px 298.156px"
+          ]
+        },
+        {
+          "width": 1280,
+          "theme": "light",
+          "documentHeight": 1338,
+          "mainWidth": 780,
+          "minVisualWidth": 363,
+          "pairColumns": [],
+          "studioColumns": [
+            "363.266px 302.734px"
+          ]
+        },
+        {
+          "width": 1280,
+          "theme": "dark",
+          "documentHeight": 1338,
+          "mainWidth": 780,
+          "minVisualWidth": 363,
+          "pairColumns": [],
+          "studioColumns": [
+            "363.266px 302.734px"
+          ]
+        }
+      ]
+    }
+  ],
+  "eligible_ranking": [
+    "studio",
+    "flow",
+    "focus"
+  ],
+  "policy_preference": "studio",
+  "selection_status": "policy_preference_pending_visual_review",
+  "browser_error": null,
+  "visual_score": null,
+  "communication_effect": null,
+  "manual_review_required": true
+}

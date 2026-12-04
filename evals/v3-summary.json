@@ -1,0 +1,59 @@
+{
+  "version": "3.0.0",
+  "unit_tests": 47,
+  "unit_passed": 47,
+  "source_cases": 5,
+  "candidates": 15,
+  "content_and_browser_passed": 15,
+  "browser_cases": 90,
+  "browser_passes": 90,
+  "subjective_scores": null,
+  "measured_communication_effect": null,
+  "results": [
+    {
+      "case": "agent-harness",
+      "goal": "reference",
+      "candidates": 2,
+      "verified": 2,
+      "browser_cases": 12,
+      "browser_passes": 12,
+      "provisional": "focus"
+    },
+    {
+      "case": "business-case",
+      "goal": "narrative",
+      "candidates": 3,
+      "verified": 3,
+      "browser_cases": 18,
+      "browser_passes": 18,
+      "provisional": "flow"
+    },
+    {
+      "case": "interactive-math",
+      "goal": "explore",
+      "candidates": 3,
+      "verified": 3,
+      "browser_cases": 18,
+      "browser_passes": 18,
+      "provisional": "studio"
+    },
+    {
+      "case": "neural-network",
+      "goal": "reference",
+      "candidates": 3,
+      "verified": 3,
+      "browser_cases": 18,
+      "browser_passes": 18,
+      "provisional": "rail"
+    },
+    {
+      "case": "research-report",
+      "goal": "compare",
+      "candidates": 4,
+      "verified": 4,
+      "browser_cases": 24,
+      "browser_passes": 24,
+      "provisional": "spread"
+    }
+  ]
+}

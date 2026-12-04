@@ -1,0 +1,306 @@
+{
+  "version": "3.0.0",
+  "title": "检索增强：准确率不等于系统收益",
+  "source_sha256": "0cd3fe9a548c623ff0a574f50b46cad784c2d07a94ccbdc509cedbc7a2d8828f",
+  "goal": "compare",
+  "goal_source": "inferred",
+  "mobile_first": false,
+  "candidates": [
+    {
+      "variant": "flow",
+      "content_gate": true,
+      "source_sha256": "0cd3fe9a548c623ff0a574f50b46cad784c2d07a94ccbdc509cedbc7a2d8828f",
+      "browser_gate": "passed",
+      "html": "flow.html",
+      "html_sha256": "564ffbd335ee7e78d79afdfe8f1cd018d9e2cd9d6c88c2fe2c32b862498eca28",
+      "strategy": "保持逐段阅读与原始节奏。",
+      "browser_cases": 6,
+      "browser_passed_cases": 6,
+      "issues": [],
+      "geometry": [
+        {
+          "width": 360,
+          "theme": "light",
+          "documentHeight": 2125,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 360,
+          "theme": "dark",
+          "documentHeight": 2125,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "light",
+          "documentHeight": 1899,
+          "mainWidth": 768,
+          "minVisualWidth": 691,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "dark",
+          "documentHeight": 1899,
+          "mainWidth": 768,
+          "minVisualWidth": 691,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "light",
+          "documentHeight": 2062,
+          "mainWidth": 1000,
+          "minVisualWidth": 780,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "dark",
+          "documentHeight": 2062,
+          "mainWidth": 1000,
+          "minVisualWidth": 780,
+          "pairColumns": [],
+          "studioColumns": []
+        }
+      ]
+    },
+    {
+      "variant": "focus",
+      "content_gate": true,
+      "source_sha256": "0cd3fe9a548c623ff0a574f50b46cad784c2d07a94ccbdc509cedbc7a2d8828f",
+      "browser_gate": "passed",
+      "html": "focus.html",
+      "html_sha256": "4843cccf3dbb2cab2777650c0a7a21ab513dc281abfd0f14ea3825ad3eeae289",
+      "strategy": "突出主图与阅读节奏，减少容器装饰。",
+      "browser_cases": 6,
+      "browser_passed_cases": 6,
+      "issues": [],
+      "geometry": [
+        {
+          "width": 360,
+          "theme": "light",
+          "documentHeight": 2160,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 360,
+          "theme": "dark",
+          "documentHeight": 2160,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "light",
+          "documentHeight": 1964,
+          "mainWidth": 768,
+          "minVisualWidth": 691,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "dark",
+          "documentHeight": 1964,
+          "mainWidth": 768,
+          "minVisualWidth": 691,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "light",
+          "documentHeight": 2264,
+          "mainWidth": 1000,
+          "minVisualWidth": 780,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "dark",
+          "documentHeight": 2264,
+          "mainWidth": 1000,
+          "minVisualWidth": 780,
+          "pairColumns": [],
+          "studioColumns": []
+        }
+      ]
+    },
+    {
+      "variant": "rail",
+      "content_gate": true,
+      "source_sha256": "0cd3fe9a548c623ff0a574f50b46cad784c2d07a94ccbdc509cedbc7a2d8828f",
+      "browser_gate": "passed",
+      "html": "rail.html",
+      "html_sha256": "71d65ec08f53900fa867d7f70870aa7669f86f86bb8373b39bf405f9b20e30d5",
+      "strategy": "宽屏将导语与主体并置；窄屏恢复顺序。",
+      "browser_cases": 6,
+      "browser_passed_cases": 6,
+      "issues": [],
+      "geometry": [
+        {
+          "width": 360,
+          "theme": "light",
+          "documentHeight": 2125,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 360,
+          "theme": "dark",
+          "documentHeight": 2125,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "light",
+          "documentHeight": 1899,
+          "mainWidth": 768,
+          "minVisualWidth": 691,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "dark",
+          "documentHeight": 1899,
+          "mainWidth": 768,
+          "minVisualWidth": 691,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "light",
+          "documentHeight": 1765,
+          "mainWidth": 1240,
+          "minVisualWidth": 726,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "dark",
+          "documentHeight": 1765,
+          "mainWidth": 1240,
+          "minVisualWidth": 726,
+          "pairColumns": [],
+          "studioColumns": []
+        }
+      ]
+    },
+    {
+      "variant": "spread",
+      "content_gate": true,
+      "source_sha256": "0cd3fe9a548c623ff0a574f50b46cad784c2d07a94ccbdc509cedbc7a2d8828f",
+      "browser_gate": "passed",
+      "html": "spread.html",
+      "html_sha256": "bed79c3203f82a49b197f06f051d84600fcc25de62fb376686b08f6a6336d9ee",
+      "strategy": "宽屏并列相邻图表，适合对照观察。",
+      "browser_cases": 6,
+      "browser_passed_cases": 6,
+      "issues": [],
+      "geometry": [
+        {
+          "width": 360,
+          "theme": "light",
+          "documentHeight": 2131,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [
+            "328px"
+          ],
+          "studioColumns": []
+        },
+        {
+          "width": 360,
+          "theme": "dark",
+          "documentHeight": 2131,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [
+            "328px"
+          ],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "light",
+          "documentHeight": 1905,
+          "mainWidth": 768,
+          "minVisualWidth": 691,
+          "pairColumns": [
+            "691.219px"
+          ],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "dark",
+          "documentHeight": 1905,
+          "mainWidth": 768,
+          "minVisualWidth": 691,
+          "pairColumns": [
+            "691.219px"
+          ],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "light",
+          "documentHeight": 1420,
+          "mainWidth": 1200,
+          "minVisualWidth": 522,
+          "pairColumns": [
+            "522px 522px"
+          ],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "dark",
+          "documentHeight": 1420,
+          "mainWidth": 1200,
+          "minVisualWidth": 522,
+          "pairColumns": [
+            "522px 522px"
+          ],
+          "studioColumns": []
+        }
+      ]
+    }
+  ],
+  "eligible_ranking": [
+    "spread",
+    "flow",
+    "focus",
+    "rail"
+  ],
+  "policy_preference": "spread",
+  "selection_status": "policy_preference_pending_visual_review",
+  "browser_error": null,
+  "visual_score": null,
+  "communication_effect": null,
+  "manual_review_required": true
+}

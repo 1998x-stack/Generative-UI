@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "lang": "zh-CN",
+  "mode": "embed",
+  "title": "Agent Harness：验证失败，回到规划",
+  "subtitle": "一次任务如何经过规划、调用、校验和反馈。",
+  "sections": [
+    {
+      "type": "diagram",
+      "title": "受控执行链",
+      "layers": [
+        [
+          {
+            "id": "intent",
+            "label": "Intent",
+            "detail": "任务与约束"
+          }
+        ],
+        [
+          {
+            "id": "plan",
+            "label": "Plan",
+            "detail": "规划与拆解"
+          }
+        ],
+        [
+          {
+            "id": "execute",
+            "label": "Execute",
+            "detail": "工具调用"
+          }
+        ],
+        [
+          {
+            "id": "review",
+            "label": "Review",
+            "detail": "证据与门禁"
+          }
+        ],
+        [
+          {
+            "id": "deliver",
+            "label": "Deliver",
+            "detail": "输出与记录"
+          }
+        ]
+      ],
+      "edges": [
+        {
+          "from": "intent",
+          "to": "plan",
+          "feedback": false
+        },
+        {
+          "from": "plan",
+          "to": "execute",
+          "feedback": false
+        },
+        {
+          "from": "execute",
+          "to": "review",
+          "feedback": false
+        },
+        {
+          "from": "review",
+          "to": "deliver",
+          "feedback": false
+        },
+        {
+          "from": "review",
+          "to": "plan",
+          "feedback": true
+        }
+      ],
+      "caption": "失败时回到规划；只有验证通过才交付。虚线表示有界反馈。",
+      "insight": "实线代表正常执行；虚线表示 Review 失败后返回 Plan。"
+    },
+    {
+      "type": "table",
+      "title": "责任分工",
+      "columns": [
+        "模块",
+        "职责",
+        "失败处理"
+      ],
+      "rows": [
+        [
+          "Plan",
+          "定义可执行步骤",
+          "重新拆解"
+        ],
+        [
+          "Execute",
+          "受限调用工具",
+          "记录错误"
+        ],
+        [
+          "Review",
+          "验证证据和输出",
+          "拒绝或重试"
+        ],
+        [
+          "Deliver",
+          "交付已验证结果",
+          "披露未完成项"
+        ]
+      ]
+    },
+    {
+      "type": "note",
+      "title": "安全边界",
+      "body": "工具输入、外部文档和模型输出都是不可信数据；授权应由宿主系统控制。"
+    }
+  ],
+  "profile": "technical",
+  "kicker": "系统设计 / 执行机制",
+  "takeaway": "Review 不是装饰性的末尾总结，而是决定任务是否交付的质量门禁。"
+}

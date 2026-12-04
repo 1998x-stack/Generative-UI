@@ -1,0 +1,225 @@
+{
+  "version": "3.0.0",
+  "title": "从输入到损失：神经网络训练",
+  "source_sha256": "cbc89786a3f3945615452ec0c37a144a6f410a30dfe9038e5f76313b9698982e",
+  "goal": "reference",
+  "goal_source": "inferred",
+  "mobile_first": false,
+  "candidates": [
+    {
+      "variant": "flow",
+      "content_gate": true,
+      "source_sha256": "cbc89786a3f3945615452ec0c37a144a6f410a30dfe9038e5f76313b9698982e",
+      "browser_gate": "passed",
+      "html": "flow.html",
+      "html_sha256": "99e73b05b696a780f476efce7dbd31cf964c87a31fe95c3a52f4252b00ab63ef",
+      "strategy": "保持逐段阅读与原始节奏。",
+      "browser_cases": 6,
+      "browser_passed_cases": 6,
+      "issues": [],
+      "geometry": [
+        {
+          "width": 360,
+          "theme": "light",
+          "documentHeight": 1521,
+          "mainWidth": 360,
+          "minVisualWidth": 302,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 360,
+          "theme": "dark",
+          "documentHeight": 1521,
+          "mainWidth": 360,
+          "minVisualWidth": 302,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "light",
+          "documentHeight": 1383,
+          "mainWidth": 768,
+          "minVisualWidth": 643,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "dark",
+          "documentHeight": 1383,
+          "mainWidth": 768,
+          "minVisualWidth": 643,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "light",
+          "documentHeight": 1562,
+          "mainWidth": 1000,
+          "minVisualWidth": 780,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "dark",
+          "documentHeight": 1562,
+          "mainWidth": 1000,
+          "minVisualWidth": 780,
+          "pairColumns": [],
+          "studioColumns": []
+        }
+      ]
+    },
+    {
+      "variant": "focus",
+      "content_gate": true,
+      "source_sha256": "cbc89786a3f3945615452ec0c37a144a6f410a30dfe9038e5f76313b9698982e",
+      "browser_gate": "passed",
+      "html": "focus.html",
+      "html_sha256": "8d40503f8c18bc1dbd20edacf49255b2549f9f50f52a44f42388dc3405e973e1",
+      "strategy": "突出主图与阅读节奏，减少容器装饰。",
+      "browser_cases": 6,
+      "browser_passed_cases": 6,
+      "issues": [],
+      "geometry": [
+        {
+          "width": 360,
+          "theme": "light",
+          "documentHeight": 1543,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 360,
+          "theme": "dark",
+          "documentHeight": 1543,
+          "mainWidth": 360,
+          "minVisualWidth": 328,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "light",
+          "documentHeight": 1404,
+          "mainWidth": 768,
+          "minVisualWidth": 691,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "dark",
+          "documentHeight": 1404,
+          "mainWidth": 768,
+          "minVisualWidth": 691,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "light",
+          "documentHeight": 1523,
+          "mainWidth": 1000,
+          "minVisualWidth": 780,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "dark",
+          "documentHeight": 1523,
+          "mainWidth": 1000,
+          "minVisualWidth": 780,
+          "pairColumns": [],
+          "studioColumns": []
+        }
+      ]
+    },
+    {
+      "variant": "rail",
+      "content_gate": true,
+      "source_sha256": "cbc89786a3f3945615452ec0c37a144a6f410a30dfe9038e5f76313b9698982e",
+      "browser_gate": "passed",
+      "html": "rail.html",
+      "html_sha256": "edc307468681b7c24828e7b713a9e8c95911d8b3714c67400f75983b83b44891",
+      "strategy": "宽屏将导语与主体并置；窄屏恢复顺序。",
+      "browser_cases": 6,
+      "browser_passed_cases": 6,
+      "issues": [],
+      "geometry": [
+        {
+          "width": 360,
+          "theme": "light",
+          "documentHeight": 1521,
+          "mainWidth": 360,
+          "minVisualWidth": 302,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 360,
+          "theme": "dark",
+          "documentHeight": 1521,
+          "mainWidth": 360,
+          "minVisualWidth": 302,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "light",
+          "documentHeight": 1383,
+          "mainWidth": 768,
+          "minVisualWidth": 643,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 768,
+          "theme": "dark",
+          "documentHeight": 1383,
+          "mainWidth": 768,
+          "minVisualWidth": 643,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "light",
+          "documentHeight": 1277,
+          "mainWidth": 1240,
+          "minVisualWidth": 676,
+          "pairColumns": [],
+          "studioColumns": []
+        },
+        {
+          "width": 1280,
+          "theme": "dark",
+          "documentHeight": 1277,
+          "mainWidth": 1240,
+          "minVisualWidth": 676,
+          "pairColumns": [],
+          "studioColumns": []
+        }
+      ]
+    }
+  ],
+  "eligible_ranking": [
+    "rail",
+    "focus",
+    "flow"
+  ],
+  "policy_preference": "rail",
+  "selection_status": "policy_preference_pending_visual_review",
+  "browser_error": null,
+  "visual_score": null,
+  "communication_effect": null,
+  "manual_review_required": true
+}

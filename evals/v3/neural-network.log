@@ -1,0 +1,25 @@
+flow.html 360 light: PASS
+flow.html 360 dark: PASS
+flow.html 768 light: PASS
+flow.html 768 dark: PASS
+flow.html 1280 light: PASS
+flow.html 1280 dark: PASS
+focus.html 360 light: PASS
+focus.html 360 dark: PASS
+focus.html 768 light: PASS
+focus.html 768 dark: PASS
+focus.html 1280 light: PASS
+focus.html 1280 dark: PASS
+rail.html 360 light: PASS
+rail.html 360 dark: PASS
+rail.html 768 light: PASS
+rail.html 768 dark: PASS
+rail.html 1280 light: PASS
+rail.html 1280 dark: PASS
+{
+  "goal": "reference",
+  "goal_source": "inferred",
+  "policy_preference": "rail",
+  "selection_status": "policy_preference_pending_visual_review",
+  "browser_error": null
+}

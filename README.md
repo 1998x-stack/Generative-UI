@@ -1,6 +1,20 @@
-# Generative UI Skill · v2.0.0
+# Generative UI Skill · v3.0.0
 
 独立的 Agent Skill：面向研究报告、教学、数学、系统架构、数据图表、商业案例与嵌入式可视化。遵循公开 Agent Skills 文件约定；不声称复制 ChatGPT 私有技术。
+
+## v3.0.0 — Multi-candidate design competition
+
+Five layout policies: flow, focus, rail, spread, studio; eligible policies depend on document structure. All share the same content. The competition pipeline generates real HTML, checks content fingerprints and optional browser gates, then emits a provisional goal-based preference and offline gallery. A separate explicit review tool aggregates evidence-based human/agent subjective ratings; no model service or fake aesthetic score is built in.
+
+```bash
+python scripts/compete.py examples/specs/research-report.json --out competition --browser --goal compare
+python scripts/select-design.py competition/report.json --template --out competition/review.json
+# Fill the review with actual visual observations before running:
+python scripts/select-design.py competition/report.json --review competition/review.json --out competition/selection.json
+python scripts/render.py examples/specs/interactive-math.json --variant studio -o lab.html
+```
+
+Open `evals/v3/index.html` for the five benchmark galleries. See `evals/v3-summary.json`, `evals/reflexion-v3.md`, and `references/design-competition.md`. Browser verification is not a claim of universal accessibility or actual comprehension. Previous V2 test reports are historical; the V3 report is authoritative for this version.
 
 ## v2.0.0 — Art Direction + Communication + Reflexion
 - 三种构图 profile，标题/结论/局部阅读提示；对称比较、中文排版与视觉节奏优化。

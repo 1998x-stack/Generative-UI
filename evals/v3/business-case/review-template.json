@@ -1,0 +1,106 @@
+{
+  "kind": "agent_visual_review",
+  "reviewer": "",
+  "source_sha256": "5854d24e6827e0ca60f26b317ef55fe2c5eed03f8728b42051a9013e86e83f40",
+  "reviews": [
+    {
+      "variant": "flow",
+      "html_sha256": "1a57578240c336fe5c421e097caa035032ec688d0dc68580d52f4a15fb458f8a",
+      "screenshots": [
+        "screenshots/flow-360-light.png",
+        "screenshots/flow-360-dark.png",
+        "screenshots/flow-1280-light.png",
+        "screenshots/flow-1280-dark.png"
+      ],
+      "ratings": {
+        "hierarchy": {
+          "score": null,
+          "evidence": ""
+        },
+        "composition": {
+          "score": null,
+          "evidence": ""
+        },
+        "legibility": {
+          "score": null,
+          "evidence": ""
+        },
+        "communication": {
+          "score": null,
+          "evidence": ""
+        },
+        "task_fit": {
+          "score": null,
+          "evidence": ""
+        }
+      },
+      "veto": []
+    },
+    {
+      "variant": "focus",
+      "html_sha256": "7bb02935054048a6e90eb47847f590d1d0944055d1f517437818c7c8b5c8a2c6",
+      "screenshots": [
+        "screenshots/focus-360-light.png",
+        "screenshots/focus-360-dark.png",
+        "screenshots/focus-1280-light.png",
+        "screenshots/focus-1280-dark.png"
+      ],
+      "ratings": {
+        "hierarchy": {
+          "score": null,
+          "evidence": ""
+        },
+        "composition": {
+          "score": null,
+          "evidence": ""
+        },
+        "legibility": {
+          "score": null,
+          "evidence": ""
+        },
+        "communication": {
+          "score": null,
+          "evidence": ""
+        },
+        "task_fit": {
+          "score": null,
+          "evidence": ""
+        }
+      },
+      "veto": []
+    },
+    {
+      "variant": "rail",
+      "html_sha256": "2eb636a6ea50fb986e2c43d6e5b8acebcac3b937b694ec1ff808a1100cb728b1",
+      "screenshots": [
+        "screenshots/rail-360-light.png",
+        "screenshots/rail-360-dark.png",
+        "screenshots/rail-1280-light.png",
+        "screenshots/rail-1280-dark.png"
+      ],
+      "ratings": {
+        "hierarchy": {
+          "score": null,
+          "evidence": ""
+        },
+        "composition": {
+          "score": null,
+          "evidence": ""
+        },
+        "legibility": {
+          "score": null,
+          "evidence": ""
+        },
+        "communication": {
+          "score": null,
+          "evidence": ""
+        },
+        "task_fit": {
+          "score": null,
+          "evidence": ""
+        }
+      },
+      "veto": []
+    }
+  ]
+}

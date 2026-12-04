@@ -3,7 +3,7 @@ name: generative-ui-skill
 description: >-
   Design and build polished, accessible, responsive, self-contained HTML and SVG visual explanations, interactive lessons, research reports, dashboards, business cases, mathematical visualizations and embeddable widgets. Use when asked to visualize, explain visually, generate HTML/SVG, build interactive charts or create a professional design artifact; not for ordinary text responses or when a specific output medium excludes HTML.
 metadata:
-  version: "2.0.0"
+  version: "3.0.0"
   category: design-visualization
   output: html-svg
 compatibility: Python 3.10+; jsonschema for schema validation; optional Playwright and Chromium for browser quality gates. Generated HTML requires only a modern browser.
@@ -25,6 +25,9 @@ Build useful, restrained, trustworthy visual experiences. Treat interface design
 Read [art direction](references/art-direction.md) and [communication design](references/communication-design.md). For complex work fill [design brief](evals/design-brief-template.md). Choose `editorial`, `technical`, or `lesson` profile; add an evidence-backed takeaway or guiding question, and place each reading cue beside the relevant visual. For teaching use predict → manipulate → observe → explain → transfer. Use `checkpoint` only when self-check adds value. For numeric x values use `xScale: linear` rather than misleading equal spacing. For qualitative comparison do not introduce arbitrary color preference.
 
 Run `python scripts/design-review.py spec.json` for explainable preflight warnings; it does not measure beauty or comprehension. Follow [Reflexion](references/reflexion.md) and [communication rubric](evals/communication-rubric.md): save baseline, critique, patch, re-test, persist supported general rules. Report real verification, not invented scores.
+
+## Multi-candidate design search (v3)
+For a complex artifact or explicit design optimization, read [design competition](references/design-competition.md) and [competition rubric](evals/competition-rubric.md). Freeze the shared JSON source. Run `python scripts/compete.py spec.json --out competition --browser --goal compare` (choose goal narrative/compare/explore/reference/overview; omit to infer and disclose the inference). Inspect `competition/index.html` and the screenshots. `--mobile-first` changes rule priority. A rule preference is provisional, not a visual winner. If you can inspect all eligible candidates, run `python scripts/select-design.py competition/report.json --template --out competition/review.json`, fill each rating with observed evidence and reviewer identity/kind, then run with `--review competition/review.json --out competition/selection.json`. If you cannot inspect screenshots, leave ratings blank and report that visual selection is pending. Preserve source, units, qualifiers, reading order, and controls. Any hard-gate failure excludes the candidate; repair then rerun. Store genuine Reflexion observations and tests, not invented improvements.
 
 ## Workflow (Plan → Compose → Render → Inspect → Refine → Deliver)
 

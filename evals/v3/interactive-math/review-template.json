@@ -1,0 +1,106 @@
+{
+  "kind": "agent_visual_review",
+  "reviewer": "",
+  "source_sha256": "33f83cad930b21ce65bce99182891eb38190f27ccc98afcc684d48f4608ac262",
+  "reviews": [
+    {
+      "variant": "flow",
+      "html_sha256": "de9c51cd4cc016d28301de61dbcbe55ab6aaff6563c296c039aa73fa8da6172a",
+      "screenshots": [
+        "screenshots/flow-360-light.png",
+        "screenshots/flow-360-dark.png",
+        "screenshots/flow-1280-light.png",
+        "screenshots/flow-1280-dark.png"
+      ],
+      "ratings": {
+        "hierarchy": {
+          "score": null,
+          "evidence": ""
+        },
+        "composition": {
+          "score": null,
+          "evidence": ""
+        },
+        "legibility": {
+          "score": null,
+          "evidence": ""
+        },
+        "communication": {
+          "score": null,
+          "evidence": ""
+        },
+        "task_fit": {
+          "score": null,
+          "evidence": ""
+        }
+      },
+      "veto": []
+    },
+    {
+      "variant": "focus",
+      "html_sha256": "b8fcdc540b4d0aeb5755b26e3cd27dc045f31fc30f67e08ebe52b4eaadceeed1",
+      "screenshots": [
+        "screenshots/focus-360-light.png",
+        "screenshots/focus-360-dark.png",
+        "screenshots/focus-1280-light.png",
+        "screenshots/focus-1280-dark.png"
+      ],
+      "ratings": {
+        "hierarchy": {
+          "score": null,
+          "evidence": ""
+        },
+        "composition": {
+          "score": null,
+          "evidence": ""
+        },
+        "legibility": {
+          "score": null,
+          "evidence": ""
+        },
+        "communication": {
+          "score": null,
+          "evidence": ""
+        },
+        "task_fit": {
+          "score": null,
+          "evidence": ""
+        }
+      },
+      "veto": []
+    },
+    {
+      "variant": "studio",
+      "html_sha256": "e08a45fc3612d9a167d39dc29e6a287bb026f57a832adc1b6a832421da53cb2f",
+      "screenshots": [
+        "screenshots/studio-360-light.png",
+        "screenshots/studio-360-dark.png",
+        "screenshots/studio-1280-light.png",
+        "screenshots/studio-1280-dark.png"
+      ],
+      "ratings": {
+        "hierarchy": {
+          "score": null,
+          "evidence": ""
+        },
+        "composition": {
+          "score": null,
+          "evidence": ""
+        },
+        "legibility": {
+          "score": null,
+          "evidence": ""
+        },
+        "communication": {
+          "score": null,
+          "evidence": ""
+        },
+        "task_fit": {
+          "score": null,
+          "evidence": ""
+        }
+      },
+      "veto": []
+    }
+  ]
+}
